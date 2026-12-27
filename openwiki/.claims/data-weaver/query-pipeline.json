@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:9287dedc4f90248e14f3701c957ea558257a1f4785e881fd2d5a3f8293bcae30",
+  "claims": [
+    {
+      "id": "claim_500d004aafd048718883bef389398281",
+      "statement": "The query route runs the safety check first and returns a follow-up with example prompts when a prompt is blocked.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L95-L114",
+          "version": "repo-lines-v1:sha256:52a84512293ab88487910518735040e9ba3ecf5dc67923d6bf132fc346480f79:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjZWYwNDkzZjlhNzAzMDMwNzA2NWJiMmNiYzM4OGU2MjkwZjVkNmQxZDMyYTEyOWViNzAwYjMxYjMzYjlmYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI0NDY0MTNjZmYwNDkzN2VjNzNkNzE1MDBkODI5MTFjN2UwMjQ4NTViZDQzMWJjZDFiOGQxODgyOTJhOTU1NGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE3MWYxN2YzM2Y2NjcyMTUxZTQxZDMwMDAzMDA3YjJjODA1MzM0ZGFjYTI0MzliNmFmNjU3NDkyZjI3ODM5NzUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_46a2cde959ea43fcaddc4986b3c41dce",
+      "statement": "When a query names no place and no selected card supplies one, the route uses Earth.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L153-L160",
+          "version": "repo-lines-v1:sha256:5dc7859fe5bafc3bb0d34e703ccf977bbf3de1bc46526c3f3bf0812b63957d7b:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWMwZDhhMWQ4OWZiNGY2N2I0MjM0OWYwY2UxYjBkNmY5ZDgxOGUzY2JmNGQ5NmU1NWNjOTRkYjIzZDA5NzEyZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDIzMWYyNmFiNjA0MDcyZTI4ZDNlYjY0ZmRiYjkzNTE3YTNkMzVlNjg2YzY0ZDRhYTk4NGM4Njg3ZmE1MjhiMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGM2M2UzYmYyZjIzMDk5ZmRmMDI2M2M2YWU0ZmIzYzEwNWE2NTJjMjRiZmRlYjBmMGFlNzUyOTBjN2JhOTlhNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzUxOTgwNmJlNGJjNjQ0ZTI3N2ZmNzYxMmM0MjY2YjNhNTM0OTZhZDNmZDMzZTM3ZDY0YWRjNGNmMmVjMzcyYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_961955ac58c14f13bc0bd4c08879aa5a",
+      "statement": "The route ends early for a parser follow-up, a chart style change or a compare request, before data discovery starts.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L168-L241",
+          "version": "repo-lines-v1:sha256:e9074887852ca2620c83699da43663a11cd5d389642858eb2bb8baee8ea2188c:eyJzZWxlY3RlZExpbmVDb3VudCI6NzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhMGUwMTgyZjg2NzE4Y2RlMGIxOGNiOWQwMDMyNjUxYmQ4NzBmMGIwNWMzMDI1NGY2ZjZiYjUzZjE1YmM5ZGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE4OTdlYmUxZmQwYjY3YjdiZTFmYTkxYmFkOTQ4ZmI2YTZkZjZlZmZkYmFiMzNhNTQyNTQyYjI3NjdkOGJjYWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYyN2YxZWMwOWMzMTNkZWY2MmQ5MDkxNzRmOGE1ZTdmOGU1ZjI5OGRiY2U3YjMzNWI5OWYyMWRhZGZiYWRlNmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0782e485968d4e129ea2ed0d186db007",
+      "statement": "Places are processed one at a time, while the time series for one place's variables load in parallel.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L262-L290",
+          "version": "repo-lines-v1:sha256:1ba492fc9eaf4b125e4a55823073988301ad39c259818ad78c5ef734ee33d8d6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxN2MxYWUxMGYwMzBkNzQ1OTc0MWRiMDY1YzgyYzA4NWVjNGE0ZjgzNjA1ZjBlZjFmOTFjNjk4NmZkZmFhZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxZDExMTZjNzM3ZThmMjM0MDg2NzM1NDM3MDExNGM5ODAyYWQxNjFiMDk0MTU1ZGQ3Y2FlM2IzMmU4YTZjODAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFkNjY4YWY4MjU3YzA3NGRmMTdmMGRkMjJiMmQxZmJiNjEyMDUxOWFmN2QwNGNhNTdmZTA4ZTUxYjVlMDM3YTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY4NzU4NDU4Y2FhMDNiNzU0YjI2ZjhiOTk1MGRiMzRjMTk3NzhmMjhlYWRhMjE3ZGQ3MmY1MjA3ODBjODg1NjkifQ"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L373-L375",
+          "version": "repo-lines-v1:sha256:e18e796d11065bc8a215aba2f8ee8a4fa341fdf236418ff8988584586e9ee2dc:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzkyMGEwODM2MWU3MTYxZDQwNmQ4MGRjODA0OGIzNWQ0MmQxY2FiMzAzZWMxOGQ3MjAxMjIwNDg3NTRjMjQ1ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmZlZDczMjI3MDMwMGFiMGNkMWE3OTdlODAxZTZiMjhjNzNmYjdmNzk3MjJiZTgyZGUwMDBhOWVmZjg1MWM1MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYThlZDQ2ZDk5NjU4MGUwNWJkNzQ0YzdlYjMyOWU0YWRlNjdhZGE5ZDlhOWY1MGVmZGU0ZDgyN2IxYzU0NzgzZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODI4MzNkODFmYmI4OGU3MjU4NWJjZmRjZmIxYzI1OGNmZmMwZGZlYzc5YzVjYWNmZGQ0NDJmZDE3NzIwYzNiOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4dfe8f25f48749c492b622cdc6275b35",
+      "statement": "Multi-place queries omit per-place notes and produce one comparison when more than one place returns results.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L401-L440",
+          "version": "repo-lines-v1:sha256:ce8e15ddfd23b50dfc88ccf1f622b6523483ce29940978b0c5bf91c12af87356:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmMmRkYWI3YTYxYjYxMWQ1N2ZmOGY5Yjc1MjZhOWQzMjc3ZGMzZjY1ZDNlMDgxNTgxMTNiYWQ5Nzg0NGQzN2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcwMWJjZDJmZTY3OTFkZjVjY2Q5MzdlNjY4NWJjNjZlMTVhNDk4NDA4ZDg1ZGNjYTZiMzBmZTRjMWU0ZTgxOTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ5MWI0OTQwZDMxNDJmMTE1YWY3ZTFiNGU2ZTUxYzY3MWM2NjMxMDNlMDg1NTcyNGI1M2UzZGU2MTIxYzIzYjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_991bc2e2ab0641479bc4447c628b40fe",
+      "statement": "If parse_query gets no JSON from the model, the whole query is used as both the place and the topic.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/steps/parse_query.ts#L87-L94",
+          "version": "repo-lines-v1:sha256:5f2bad79155ac8734b448e538783a18d970db2e0bd64e028082a9ef562e7c637:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzM5NGM4ZmQ4Njc5OTZjNGZiNDVlOThmNTQ4NDZjZDg1YjQzYWI1YmQ1YzY4ZDY3NDMxZTg3NmYwN2YzYjhkNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjdlNTc4OGQ1ZDlkNzNkMjRhODFkYmMwYTVhNzRiZmE4MmM5YzNiM2FmOTllNTJhZjc5NmU5MGI0NjhhOGEzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzhhMDNhZDRiNTdkMzQ0OTI3YzRhMjY4NjdkM2M3NzRlYzBkOTllMGYwNjAyZWJiZWQ3NGJkYjhjNWI3MzkxNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTc3ZTcyM2NlZDQ0OTA0NDk1Y2QxNWY5NTBiNTQ5MjM3MWU1Y2I1ZjgxZmMxMjI4NTU5ODY4YThhZGVmYjVkNiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1295bf3011604321ae77d84e63a759cd",
+      "statement": "The tool loop returns empty text when a tool call fails or the tool limit is reached, and the route then skips the place.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L306-L314",
+          "version": "repo-lines-v1:sha256:5780a8c8cff9f3145b6fdc63a0ab660371daf05972b6d06addb051d77e405cdf:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWI2MGFlOThjZWEzMTc2ZDVlM2E5ZjY4ZmViNTFiZTMyMGI2MGZhM2I2NDA3MDdkMDMyMmE3YzI0OWM2ZmQ2MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODgwMDVkNTcxMDZhMzYyZWIwMDBkYWYzZGE0Njc0YzgyYjUxOGZmNWEyZTJmNjdlZThlNzU3YTMzM2MyYWY2NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzY2N2M4OTk1ZWNlOGY0MGNmZGQxYjg3NzA4ZjljYmRlOWE2NDVhNzcyMjgxYWNkYjAxYTA3N2ZlODQxZDEyYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmQ2MGJmMGMyZjkxNWQ4NGM0Nzg2ODc1MGVlNjU3NjYwMTM0NjBhOTJiYmZkNGEwNzA5NTViOTNlY2VjODY2MSJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/steps/data_discovery.ts#L153-L230",
+          "version": "repo-lines-v1:sha256:a8c63e1b064b3f7f349de1b08512b54f447f8003e0fd5382c83fb4a71e8f3429:eyJzZWxlY3RlZExpbmVDb3VudCI6NzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwOTAxYjY3YWU2OWJlYTAyNTMyNDE4YjU3NmNhZmYwMGQ1N2QxYmM1MDM3MTRiYjc4N2M2ZWJmZDIyNDBiOTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgyNzJkY2MxZDE3MTEyYjlmYzg0ZGI0MGM3ZGMzYTRkOWUzZGJmY2IzNmQyYjIwNDljOTZhNDIzMTc1MTA2NTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlMTJiNjExODk0M2UzMGMwMDY4MzNlNzgxNjMwYTUzYjMyZjQxN2VmNWY5Nzk1YzNmMTJmMzMwODAyNGM1ZDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhMWQxYTYzMzkwMjI5Yzc5ODM0N2U4M2EwNDA1NDQxYzk0MDAwMzUyODRhZDE2OGMxYmY2Y2RmMWQ3MGEzNzAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aa90fc8f81f247ffb300240ad4a76ed2",
+      "statement": "MCP calls combine the caller's abort signal with a 30 second timeout.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/clients/mcp.ts#L23-L38",
+          "version": "repo-lines-v1:sha256:5de27e7586d6af2d3ea36ab70f998be10035f3afa9c320f8043e1f0113afdc56:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1MjRhNzkxNWQ4M2I1NzhiNGFlMWJmZGMwMWVkODA5YTBjYjI1OWFiOGQzYTE0Zjk0ZjMyN2JhMWExOTFjYjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNhM2U0NmY5NDI3NmI2ZjZmNGVkMWYwMmFmNzhiZWY2YTJlZTFjNDM5ZGQ1NTg0Yjk3Mzk0ODMxMzIxNGQyYjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA3OTg3M2ZlMTRmNzE2OGM4OTMyMWQxZDM4NjgxOThkNWNjYjNlMTBkN2NjZTcwMmY0M2YzYjBiOGVkOTBlZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5ZWU3ZjFiNmViNWFhODg4M2ZkZmUxYTI1ZDNkYjFiMTkwMzg1MDg0ZTU0ZTgzNzg4Yzg0MTAzMDk0MWYyMWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c33b9962b6f244dda38d15a91cf5b88b",
+      "statement": "fetchTimeSeries catches every error and returns empty facets, which the table renders as No data.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/steps/observations.ts#L5-L41",
+          "version": "repo-lines-v1:sha256:7694ff6a313860602b6f02f967ea275673420aad9ae4686980eaeca54f6642e5:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk2YTk2ZmU5Y2RlYjgxYjU2NjUwODQyMmU5YmM2OWQzZjc0YzY4ZDk0ZWRjYzAzNzExMDg3MzY1ZDE1ZTVmNTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMWQxYTYzMzkwMjI5Yzc5ODM0N2U4M2EwNDA1NDQxYzk0MDAwMzUyODRhZDE2OGMxYmY2Y2RmMWQ3MGEzNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk1NDhkZGExNjVmZGRhMjRlNDQ5YmIxMzZmN2U1M2Q0MTc0MWQ3NDU5MDcxYzZlMjk1NDQ2MmQ5ZDM4ODFjMWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/steps/render_result_html.ts#L44-L47",
+          "version": "repo-lines-v1:sha256:dcb8dc2ff23dafdfbc2a6dd4463ecde4710370fac58a629f7ab3da9168af7b8a:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjMyODQxZWVmNjUzNjY0NDJmMDlkOWM5OTA1MDZlYTIzNTM1YjBiMWNmNjliNjk0YTUzZWY5MTgxMDQ3NDQ0ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmM3YTBjNGZiYWEzZDc3ZTQ2OGViOTZjYWMzMjFhZWJjYjU0YmY2MDVmYTI4MzBmZDkzYmEyOTQyNzhjMmI0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODNmZTBkNmVhNTdjMWNhMzIyYjAyODJmNTYxNmI5YTZkMTkyMTYxZDkyMzlhZWFjYTQ0ZjI3ZjcyNjc4Mjg1NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDI1NDYyOGJkMTAzOTQ0YjQ0YmVmY2M1YjU2OGFiOGViZmUwOGMwZWM4MTcyMjQ3MDY1MDkzYmM2OTM2ZTk2MSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_bb8d7fc64faf4735ab253fafca87642c",
+      "statement": "Prompts are loaded from Markdown skill files whose body is the system prompt, with only maxToolCalls and regexPatterns read from frontmatter, and are cached after first load.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/config/index.ts#L107-L131",
+          "version": "repo-lines-v1:sha256:e0212ac32c3891c2015d70ac9fa16581c240cbaaf1e4978b4bf159da5e183f9d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2NTI1NmI3MGY5NWYxYzdmZjRmYTFlMzI5NWNjNTBkM2E3YzZjMTYzMzdkNjllNzU4YzNlN2YyYjFjYTVjY2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMWQxYTYzMzkwMjI5Yzc5ODM0N2U4M2EwNDA1NDQxYzk0MDAwMzUyODRhZDE2OGMxYmY2Y2RmMWQ3MGEzNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlmMmNkMWZlZTFlZjBlY2ZjODFkZGMyMTYwNmQ5MDJmZDYxY2ZiYjA5NjhkZjViNWM0OTZkY2Q1ZmRkZmRkNmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlmODczYTI4N2I3ZmQ4MmE4NTE5MjcyZGVhNGEwNTJhMTZiZTNlMDE2MTFkYTFlNWYyNjY5Mzg2NTYyNzBiZTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_57f046d7e7ba4804b5c6d7990f12a248",
+      "statement": "Environment variables override the service defaults for endpoints, models and the Gemini API version.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/config/index.ts#L76-L105",
+          "version": "repo-lines-v1:sha256:f3368a7f1a2fc6677979dda352f896ee16345df17b9c8cbe18725cea9d321cf6:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiODBlZTQ1ZDQ5MGJjZDE2Mzg0ZTk4NWIyMTAwODAzM2UyMDM5N2YxOTljODc3MzE5ZWI3M2MwMWZhNmI5N2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMWQxYTYzMzkwMjI5Yzc5ODM0N2U4M2EwNDA1NDQxYzk0MDAwMzUyODRhZDE2OGMxYmY2Y2RmMWQ3MGEzNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE2OTU1MWMxMjdkNDk1ODdhMzgwZDUyMGE0MGFiOWU2NjYyMGQ4YzJiMWFiYWJjMTgxZGFmNWY1YWU1ZTZmN2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk1ZWI3ZGUyMzljYWQ5YTczOTc2YTdiOTU0Mjc4OGJhMGQ5NWYxY2EyOTIzNTI0YjBhYzg0MGE4OTg5NTk3OTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3332b8b9fcc444bfb9b2204ce06bd610",
+      "statement": "The combine endpoint requires at least two results, while a compare request through the query endpoint proceeds with one or more.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/combine/route.ts#L38-L43",
+          "version": "repo-lines-v1:sha256:2fdc127e0086e33e1a967de49a1311d5707aedc3b07ef3338161b906afea7131:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWQ2NDExOTkyYjVlNTZlMzZmYzRjNmNlMjEwZmRhMzM4ZjhmMTAwOWMxMjE1MGNjYzBlZWY4ZDc3MDk4ZDRjMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjdlNTc4OGQ1ZDlkNzNkMjRhODFkYmMwYTVhNzRiZmE4MmM5YzNiM2FmOTllNTJhZjc5NmU5MGI0NjhhOGEzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWUxMmI2MTE4OTQzZTMwYzAwNjgzM2U3ODE2MzBhNTNiMzJmNDE3ZWY1Zjk3OTVjM2YxMmYzMzA4MDI0YzVkOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjYyN2FlNTdmNzhlMjM5MGM3ZGMyMjE1Y2I4YzM5ZDM3YTFmZTc2ZGRjZTYwMTYyYTJkNTM0NDNkZDljNWY4OCJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L188-L204",
+          "version": "repo-lines-v1:sha256:70968fda54336ec3ae1555a40742a34391f05da07bebef6ff0add983e3f8e07f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYxOGE1MzcyM2QwYmU5YmE1NzVmMWUwZGQzMWI3ODgwNTlkOTQ5MmY0N2FjNTkwZTgxMmQ1OWY4YjlkNWEzZDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4MDA1ZDU3MTA2YTM2MmViMDAwZGFmM2RhNDY3NGM4MmI1MThmZjVhMmUyZjY3ZWU4ZTc1N2EzMzNjMmFmNjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhODMzMzljY2FhOTAyNGM2NWZkYjM0YWZmNjhlY2VlMGU4ODRjNDk5NTMzYWUxZDNjYjNlM2Y2Y2YyODk0YmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyNWQxNTY2NzJiNmMzMTA2YTEyM2RmMTNkN2FhY2JlZTM5ODQ4NDI0YTMzZDU3ZTRlOTNjNjJlZjEwYzJmNjAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_408a280ee47e43bb84c7d0c7a14dcd7b",
+      "statement": "The stream event names and payload types are defined in a server types module that the browser stream handler also imports.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/scopes/atlas/query_provider.tsx#L14-L20",
+          "version": "repo-lines-v1:sha256:f91c170e2ded7d25b13cd844bdba8d4957e77cd3836b167282f4546c7b8fc135:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzFiN2Y5MDc4ZTllNGUxYTQ5ZGJkOTgyZmJmYjFhZTlmZWUzNTk0OWE2OGE1N2I3YWI1YTg0YTlkNzJlMDUyYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWIwNjAwYWQ2MzhiNTI2MmNmNjIwNzM1Y2FjMTMxZDc4NWQ3OWZmNmFkOTM3YTk2YjBkOWRlMmQ1ZGEzNjU4NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTVlMWZiYjQ1ZmZkZjgyMGMxNTllMTQ1YzllZGZjMTkzNWQzN2RjZWJmNTBjYTU5OTY1MWI2MmZiM2FiMTA0NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTZiMjNjM2UzYjAzYzhlYTI0ZDFlNGIyZGRmYWMyOTMxNjYxMThhMGY1OTE2MjQ0ZmI3ZTAzMzRlYzgwZjgyZCJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/types.ts#L202-L239",
+          "version": "repo-lines-v1:sha256:615c67e624b67c9170b0c5b6d76399a192aa3fbe8befb825887a5314b69a8104:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0MGRmZjMzOGEyNDRlOGU4ZTJiZjU5ZjY0Mzg1NTI1YjllMzBlYzViZDU2YjE5OGI1Nzc1OWM1ZDgxYzJkZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmZWY4NmNjNDk4NjkwMGU0YzBlNmZhZWE3YThiOTgxYmQ3ZDg2ZmM1YTZmYTZjNmY5ODA1MDM4MzU2NDk2NDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdmNGYxNzEwM2FmODUyNzYxN2I2OTA4ODdkODAyYTc1Y2QyOGI2NWRiYjhhMzRlYjVlYmIzZTJlYzBiNzJlNmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-27T00:41:04.869Z"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/bigtable-import/import-automation.md": {
+      "pageVersion": "sha256:98721e03ae2cc0ccca53eb8fadf3afba08669899bcca17ec2e0d3ceb8e3e4bc7",
+      "completedBy": "unknown",
+      "completedRunId": "ddcf167a-0238-45d1-9db7-788abb4ba5d4",
+      "gitHead": "a2e28c76dce868b83eef43d517c1d4b9520c37e6",
+      "sourceFingerprint": "sha256:619c0608f870dac0d72903db87e8e6e14e29751590aa0814d627f80fc9a03a24"
+    },
+    "/openwiki/data-weaver/canvas-and-state.md": {
+      "pageVersion": "sha256:24dc3c319c1186572a01b29060d2ca597a82905b029e29a1b2eacd685d117a63",
+      "completedBy": "unknown",
+      "completedRunId": "ddcf167a-0238-45d1-9db7-788abb4ba5d4",
+      "gitHead": "a2e28c76dce868b83eef43d517c1d4b9520c37e6",
+      "sourceFingerprint": "sha256:619c0608f870dac0d72903db87e8e6e14e29751590aa0814d627f80fc9a03a24"
+    },
+    "/openwiki/data-weaver/cards-and-charts.md": {
+      "pageVersion": "sha256:ebdb821129bed8dc9ab90a7f368100344fa79b5707a8a6bee58cb61778444f95",
+      "completedBy": "unknown",
+      "completedRunId": "ddcf167a-0238-45d1-9db7-788abb4ba5d4",
+      "gitHead": "a2e28c76dce868b83eef43d517c1d4b9520c37e6",
+      "sourceFingerprint": "sha256:619c0608f870dac0d72903db87e8e6e14e29751590aa0814d627f80fc9a03a24"
+    },
+    "/openwiki/data-weaver/query-pipeline.md": {
+      "pageVersion": "sha256:9287dedc4f90248e14f3701c957ea558257a1f4785e881fd2d5a3f8293bcae30",
+      "completedBy": "unknown",
+      "completedRunId": "ddcf167a-0238-45d1-9db7-788abb4ba5d4",
+      "gitHead": "a2e28c76dce868b83eef43d517c1d4b9520c37e6",
+      "sourceFingerprint": "sha256:619c0608f870dac0d72903db87e8e6e14e29751590aa0814d627f80fc9a03a24"
+    },
+    "/openwiki/data-weaver/ui-conventions-and-tokens.md": {
+      "pageVersion": "sha256:99fd5b47fcacea59fdbd4e3fa582294f97241cda985dfced2a625be1c267cc4c",
+      "completedBy": "unknown",
+      "completedRunId": "ddcf167a-0238-45d1-9db7-788abb4ba5d4",
+      "gitHead": "a2e28c76dce868b83eef43d517c1d4b9520c37e6",
+      "sourceFingerprint": "sha256:619c0608f870dac0d72903db87e8e6e14e29751590aa0814d627f80fc9a03a24"
+    },
+    "/openwiki/narratives/narratives-app.md": {
+      "pageVersion": "sha256:b368e8eaa5b8a4d375fcd5efd43915a858e8dd804497e75322755620b19e8d71",
+      "completedBy": "unknown",
+      "completedRunId": "ddcf167a-0238-45d1-9db7-788abb4ba5d4",
+      "gitHead": "a2e28c76dce868b83eef43d517c1d4b9520c37e6",
+      "sourceFingerprint": "sha256:619c0608f870dac0d72903db87e8e6e14e29751590aa0814d627f80fc9a03a24"
+    },
+    "/openwiki/operations/builds-and-deploys.md": {
+      "pageVersion": "sha256:c11334a92b096bf5ab16f7972ca77c499fa6a9019e73755641f416273f307755",
+      "completedBy": "unknown",
+      "completedRunId": "ddcf167a-0238-45d1-9db7-788abb4ba5d4",
+      "gitHead": "a2e28c76dce868b83eef43d517c1d4b9520c37e6",
+      "sourceFingerprint": "sha256:619c0608f870dac0d72903db87e8e6e14e29751590aa0814d627f80fc9a03a24"
+    },
+    "/openwiki/operations/checks-and-traps.md": {
+      "pageVersion": "sha256:428aa6bb2fec6e5754528cee151482fba6e6c0896fa8f3f107d3b41d4fcc963f",
+      "completedBy": "unknown",
+      "completedRunId": "ddcf167a-0238-45d1-9db7-788abb4ba5d4",
+      "gitHead": "a2e28c76dce868b83eef43d517c1d4b9520c37e6",
+      "sourceFingerprint": "sha256:619c0608f870dac0d72903db87e8e6e14e29751590aa0814d627f80fc9a03a24"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:16bf1a95f667c6177b8f4d2018093403e4aff6426720b8f2ddd77be286b45295",
+      "completedBy": "unknown",
+      "completedRunId": "ddcf167a-0238-45d1-9db7-788abb4ba5d4",
+      "gitHead": "a2e28c76dce868b83eef43d517c1d4b9520c37e6",
+      "sourceFingerprint": "sha256:619c0608f870dac0d72903db87e8e6e14e29751590aa0814d627f80fc9a03a24"
+    }
+  }
+}

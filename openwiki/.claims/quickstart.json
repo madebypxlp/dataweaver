@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:16bf1a95f667c6177b8f4d2018093403e4aff6426720b8f2ddd77be286b45295",
+  "claims": [
+    {
+      "id": "claim_bb06c86a7d534f3494875624f55972b2",
+      "statement": "The root README describes the repository as a collection of tools built on Data Commons APIs, and Data Weaver is only one folder within it.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L1-L5",
+          "version": "repo-lines-v1:sha256:ac870a7c0470e57a56bef5b6879fbd80b93cb89b54c253dbee3b6308f5655317:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjAzNWIxNWRiZjA3Y2UzNDFjMzc5ODNjMDcyYzExZmIyYmNmZTc3YjRkMzQ0Zjc4MDQzZDExNjgxNWViYTY2ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzI1ZDg0ZWQ5MGZmYjdmNzMyMTc4YTRjYWE1Nzk4OGViOGNjMmY3NDIxN2M3NmUwNWIxOGZmMjA5ZWZlYmMzZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTY3MDFmMjZhODg2ZDdhNzA4YWFkNjA5NDE2NDE0OWE3NTNkYWMyOTBlNmU5NjIyZjA4OTBjZjRmNzJiMDhiOCJ9"
+        },
+        {
+          "resource": "repo://dataweaver/AGENTS.md#L3-L5",
+          "version": "repo-lines-v1:sha256:fddcc2159df99eb4da6857091c6e62726a16c486ede8e6f6187f323b11d3ad8c:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTg1YTQyNjA5ZjRjMGM1ODNjNDhmZjkxZDlhZjBiZjBjMjVmZTQ3ZjQ4ZTU4Y2RhMmM4ZjMzMjU3Y2YyYmRlZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzE3ODQxOWJkODVlZDM3ZWM4MWEwNWI3MjcxYTZkOGE3MTEyNjI3MGZmZTQ5OGViNGI1MmE3YjQxMjUzMDA0YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTVkMWE2NzI2NTg2YTUyNDk4NWFiMjI2NTljMDYxYTQ5ZjhiMDY4YzMyNDU5ZWJiOWNjYzFlYjMxNDc0MjM3NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzExMjA1NzY1ZjM4M2Y4OGEzNjg4YTk0NmY4ZTcyMjM4YzU3Y2U5MDZiYWVmYTkzMGIzZDNhYjVkMDE1YjZkNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5a4a94de328745f1ab4a1bf6637ddc8f",
+      "statement": "Installing the Data Weaver workspace runs a prepare script that generates the design tokens.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/package.json#L17-L18",
+          "version": "repo-lines-v1:sha256:714ef9bdfe11c620ea2720a849cdc06f4cc7f3275bec4f6e5d9193a9cf625681:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWE3MTQ3OWJkYjMzMmVlOTBlZTUxNzRlMzQwZjM0YWFjODZjZmNlZjU3YTllY2NkYTg5MTc0N2FhZDkyNjc0MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2U4OGNlOGNjNjYwMWY4MTE0OGJhYzY0MDYxMzI1NDY2Y2NkMzA4YmQxMWZiMTg4NzEzZTQxMzcyNDIxNjU4MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzVmNGRkNmJiMjg3ZGQzYTZmYWNkMTMxMjJkMzYzOTNiM2RkYTBjZTA0OWYxYjk2ZTcyYTlmMTY0MjZmMTkzZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTYwNmE0Nzk5Y2EyMDQ0OGJjODQyY2I0MzkzNGJmYTkyMGZlYTM3ZDQ2ZjVjZjA2YjE3M2ViOWMxYTQ3ODEwZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_791b060866b346f495a2a66407eaddb2",
+      "statement": "The Gemini and Data Commons clients throw when GEMINI_API_KEY or DATA_COMMONS_API_KEY is not set.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/clients/dc_api.ts#L36-L38",
+          "version": "repo-lines-v1:sha256:3768832e3c77498a1d9e4506a4e17cb8ef868cd2b8c440f91c51ce5d12a2a3e4:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDI0YmQwZjYzOWEyNWRhNmM0N2VkMGUyOWRjMDBhNDVmMjQ1NGQ2YjFmYzhjMDQ3ZGRiMTE5NGNhY2RlY2UyMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2IyNDUxOTk0MzJmYTZjZTU2MmI1MjQyNjk4NDhjYzA1NDEzODk2ZTA2MzI1OWIwODZlYTcyODUyZWFmN2ExYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTBhNzBhYTQ0YjcxZmE3OTEwMzExNTcwNWZlMjMwNjMyNTBkYWIyZDIwMDViNzc5NjRiZTVjYThhYTRmYWU1MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmJjOWU1MzI3M2I0NWEwODEyOTRlZDg5OGJmMWU3OTVlOTY3YWE2NTRhNjVjNzg5NTRkMDMyZmVmMGMxOThjYyJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/clients/gemini.ts#L6-L15",
+          "version": "repo-lines-v1:sha256:03ecd54d1288bdb2c4ac0da50097e980a2310f96ea9d05622871ea44420e525b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhZTUyNmM2ZWVlZjdiYjNhYTYyYWFkZGU5ZDI3YzRhOWRmNzExMDc0YTM4ZDZmOGI3OGJhOGZlZGI3OTVjMDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMWQxYTYzMzkwMjI5Yzc5ODM0N2U4M2EwNDA1NDQxYzk0MDAwMzUyODRhZDE2OGMxYmY2Y2RmMWQ3MGEzNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA1MjcxZmQ2M2ExYTYwMjljZDg5MTNmZGM2ZWQxMGMwYjg3YmNiZGY5OTkwYTE0ODQ4NTczYTBiMzRlMDM1MDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUxZTFiM2M4M2FmMDVkMDliNzMyMGU4YzFiZDFmZTJkYTRiNzhhMmU0YWZmNWJkYTJjNzdlZjIxYWQ4NGIwZWYifQ"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/clients/mcp.ts#L9-L11",
+          "version": "repo-lines-v1:sha256:3768832e3c77498a1d9e4506a4e17cb8ef868cd2b8c440f91c51ce5d12a2a3e4:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDI0YmQwZjYzOWEyNWRhNmM0N2VkMGUyOWRjMDBhNDVmMjQ1NGQ2YjFmYzhjMDQ3ZGRiMTE5NGNhY2RlY2UyMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2IyNDUxOTk0MzJmYTZjZTU2MmI1MjQyNjk4NDhjYzA1NDEzODk2ZTA2MzI1OWIwODZlYTcyODUyZWFmN2ExYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzRjZjQ0ZDc3NzM3ODJjZGIzYTY4M2UyY2E0NDFiZjMwMDQwMDUzZmU3YWVjODhkYjQ3YmRhMTU0YjU4ZTA5MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjc1MzMxM2UwMGMzOGZjNzM5NTAxNTQ4Y2EyYmYzMWZlNDdkY2JjNDY2YzQ4ZWI0ZTlkZTM2MDNjNGMyZDRmOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_29880b0deea34cd3b43df0c993f50363",
+      "statement": "The Narratives dev server runs on port 3000 and proxies to a backend and an agent service set by BACKEND_URL and AGENT_URL.",
+      "evidence": [
+        {
+          "resource": "repo://narratives/vite.config.ts#L36-L52",
+          "version": "repo-lines-v1:sha256:ea09083900cc96cfc17ceff302ed3a64b23c1051f0f5181d60678864a11b0680:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmYjI5ZTlhMzljMmFhODViZmUxOTgxZWNhNzg3YzMwNjA3MTVjN2YyMmE4ZjFhYmI0ZjFlNTI2ZTFhZDBhOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVlYjZiNDBiMWM5NTU5MzYxOTJhZTY0OTcwZjAzMWUwMTJlZDA1NjkyYzE3Njg4Yzg0YTk3MDEwYzJjMzY0NTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAzYjI1MTQyMzBhNzRlYTdmMDkyMDFmMjU0YmE4NTM4YmNlMTUwNGIzMWJmZGQ0ZmE0ZTZiYWVhOGNlNTJiZWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZmZDVjZDRmOTU3MzJlNTU0NmQ1N2Q0ZmZkNzNmZTJiOTMzYjE0OWViNDdmMTZkMzgxN2E1MjRiYjk4YzY0NDcifQ"
+        },
+        {
+          "resource": "repo://narratives/vite.config.ts#L7-L20",
+          "version": "repo-lines-v1:sha256:90d19c05acd5f6ed7bd3cfba3274dc85c921c41db02c85b8014bb7aea908bf4f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwZTk0OWQzMTk0NGM0ZjQ5NmZhNDQ5OGEwZGE5N2VkMzdlMTFlYmQ2YTBmN2VkYTEyYTVhZjdlOWY1NjUyZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyYTJjYjI1YTEyMmI0NDIyMWE2MjM0ZWM2NjBhN2I1ZmI3ZjliZGU3YjNiOWUyYjNjNTU5YTBkOTZmYWM3MzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3ZTZhMGZiMDdiYTQwOThmYTk2ZGYwYTE2YmNmMTdiMjc1Y2Y5YzYwZmRlMDg5OTkyMDVjODBhMjI0ZDEwYmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBmMzRiZWI2ZmU2MTliMmI0NTk2YTI1ZDZjOGQyZDUzNDAyYzAwOWM3MmY1MTA5NTE3YTU5MTU2NGMyN2FjNjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ab1e6584c35f4511ac313040f9db7611",
+      "statement": "CODEOWNERS assigns separate reviewers to dataweaver/ and narratives/, with the last matching pattern taking precedence.",
+      "evidence": [
+        {
+          "resource": "repo://CODEOWNERS#L3-L13",
+          "version": "repo-lines-v1:sha256:7655dd157cbf916285f5b00d1e6bbb32acf7e541b1228c1fb271e77ea7cd9049:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0ZmViY2U3OTI1MDQ3MjJmMjFkYTZiNmYzNThiYjIxMWFjMjY0NzUzNjRiNzQ3NGZlMmIxZDE4N2Y1ZWIyOGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhMjE1ODZiNDM1ZmMwNjNiODFlNGFkYTZmODQ3YTBjYmNjMTkwYzhjNDE4NTE1ODI4MDUyMWJhZjY5YWI1OTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImViMDhhOGU4Y2EyNTlkZWIyNDYzYjliODNjZjVjZDg1OTJlNTMyODAwYmNmNTAyY2M0OGJhMTk5MzE3MjdmZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-27T00:41:04.869Z"
+  }
+}
