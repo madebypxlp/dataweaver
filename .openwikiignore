@@ -1,0 +1,19 @@
+# Paths OpenWiki must never read. A read boundary, not a guarantee.
+.env
+.env.*
+**/.env
+**/.env.*
+**/license.key
+**/license.key.*
+**/*.pem
+**/*.key
+**/*.p12
+**/auth.json
+**/.npmrc
+**/*.sql
+**/*.sql.gz
+**/*.dump
+**/*.sqlite
+**/storage/logs/**
+**/node_modules/**
+**/vendor/**

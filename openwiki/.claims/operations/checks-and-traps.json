@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:b0a7f476f43a94d277149c71b8c24df4e9df5eb8651c1e94177a65cbf1d27ab2",
+  "claims": [
+    {
+      "id": "claim_0e6faf868e994a2ab17b6313320bf02a",
+      "statement": "The Cloud Build test file runs only the Go tests.",
+      "evidence": [
+        {
+          "resource": "repo://cloudbuild.test.yaml#L15-L25",
+          "version": "repo-lines-v1:sha256:786113df21278e8114a6d5546248d5834fee13e1d1d6c8914d00cfd23e06783e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjM2I1ZGFiZDk5YTk1MDY1YjA4YTRmZjFlM2Q0Mzg2MWE4NDdmZGU3ZTkxZTdiOTE2MDg4YjE3NDZjYTEwNGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4YTBkYzNkZDJhNWMxNjkwOGIyODk4ZmE4ZWI2NDZkZjVkYjZkNTU2YWI3YWVmMDlmMjM1MGJmY2FmMTVkNDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkMWU0MmNlN2U3NmQ1YzFmYzIxMzZlNWZiMmYwNDA2ZDgxZTk2MDczMDc0ODkxNDFmNWEyMjZkMDkyYWVmZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bf2239e343844ef594c222883fbcdba9",
+      "statement": "The Data Weaver workspace defines no test script, although the root conventions require tests for new code.",
+      "evidence": [
+        {
+          "resource": "repo://FRONTEND_CONVENTIONS.md#L22-L31",
+          "version": "repo-lines-v1:sha256:a821b917591318d15b5c046d26874e95cc9aa45ba243a036306a6b5b58736c98:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmODgyNDgwOGYwNjA4MDU0YzlhYjFlMTk3MTZiY2MyMDVhMzE2ZTRjMjc4OTc2Yjg3ODQ1M2FiM2RkZGEzYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhZGI5MThlY2JlZGQ2Y2MzZDZmNDJlNDMzZTM3YWU4ZjBjNzBiZTg5M2Q5OGZiYjIyOTFiYjU2MGZkMTk4MmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNlYjg0OWM4MjE1MzJmOGNjY2IzZDFiYTdiMTVlZTE1MDUwMWYxMzg0YmVjYWI2ZmM0NjFkZjJiNDA2NmJmYzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE1ODhkN2I1ZDFkMDBmMDUxMWIzMzUwNzY5YzcwY2Q3NmFiYTcwY2VhZDU0MmM2NjMyMTVlN2ZhOGU1NWI0N2YifQ"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/package.json#L4-L9",
+          "version": "repo-lines-v1:sha256:1d8ab71190786b3b9a457526ff36576e127e907b85dee31f1b341aed460334a5:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQ4MzNkNTk0OWMwM2E0MGNhOTUyNDkxNjEwYTY2NTk2NDRiM2FhNDY2MzYyZjc5OTAyMGRiZjE5ODE1NDdkYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1Y2QyZmI0ZjNkZjg4NDUxNTI1NWIzOTUyM2YyZjhiNTQ3MmJlZWE5ZjU2NmZmY2EyMDRkYjgwMjU2MTA0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGVjN2M2NTY5OWQwOGZlODYxNDVkNGM3OGVkZjY0NDc5MjQ2OTU4ZDlkOGIyNDJjMmU2MzY2MmI4MDMyY2I1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjZkZmQ0ODllNzBhYWJkNTdlMGY5MDA3MmNkNDM5OTZhZThiMjZhMGE0M2I2ZDQ0NDYyNzhmYjc4N2EyM2FlOCJ9"
+        },
+        {
+          "resource": "repo://dataweaver/package.json#L7-L19",
+          "version": "repo-lines-v1:sha256:26f8435ac3a9fa844a1c3f166ba551413723ff893565ae74591838327d4e20c8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0ODMzZDU5NDljMDNhNDBjYTk1MjQ5MTYxMGE2NjU5NjQ0YjNhYTQ2NjM2MmY3OTkwMjBkYmYxOTgxNTQ3ZGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkNWNkMmZiNGYzZGY4ODQ1MTUyNTViMzk1MjNmMmY4YjU0NzJiZWVhOWY1NjZmZmNhMjA0ZGI4MDI1NjEwNDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU4MmY5NTJkOTNhMjFhZTY2MDEwYjAxNWJhOGVmOGZlNDM4MGQyYjI2YTAzNDRiOGM1M2VhMjE2MzQ4MzUxMWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUyMzg4NzI1OTJiMzFmYzlmNDAyMmRlYjMzNzE3MGIxZWI3MDU2OThlMDZkMmNmMzQ1MTE2NTEwZDJmYjA4YzIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_368237995350460481216dcab42aca99",
+      "statement": "DoesObjectExist reports true for any error other than object-not-found.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/lib/common.go#L63-L77",
+          "version": "repo-lines-v1:sha256:29e9a8e1f594a4a2186758d0326d32fae710f0c0268b9c3323c0e23079affd02:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlMjAzYzYzNTMwYzQzNDFhNzMxMjM3Mzg5MmYxMjYyZWE5YjI4MjM2NzQ2OGE4MDYxZjBkNDhiMDc0ZjY1NTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzN2M5OTM2MmNlODI1ZTc2NjQ3ZTNhOTZkMTBiODM4YTRiNmIyNmM3YWJiYWE5OTY1Yzg3ZDNiN2Y5YWQwNzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZkYjdmZDhiNGUxYjg5MzUzMjFkNDJjMDBkNTNmYjRkZTlmMzlhNDI4ZWM2ZGY5NTFjZDY4MTNkNTdhOWY5NjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_75211cbdb23f418fab0d41b87ef57880",
+      "statement": "When launched.txt exists the function wraps a nil error, so the skipped import ends without an error or a log message.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/base.go#L81-L87",
+          "version": "repo-lines-v1:sha256:cf3f71367875326aa94f86e5f72f3939843b9b355cba6659ebc611f4db716ccd:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWQ1ODEzMDFmYzZmMGZjODlmZmU3MzlhNzk3MTg2ODYzNmQyYjVmZTMzMzJiYzg3ZmM4MWVmZDk4NzE2ZjE2YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjRlZmM0OTQxOGQyNmRjZjEyOWIyMmE2YWEyMTEwOGNlZWMzNzY3N2EzMmQwOGU5ZDVmZWUzNWRkYTY2YmI5ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTc3NDUyNjM5NjE4ZWRhOTEwMWFmMjVmNjJkYWM1Y2ZmZTEzYmY5MTJhM2FhMzFlMTRiNWVkMjAyZDk5YjM3MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDdiOTA4NjQ4ODE4ZTViM2QxOTM0MzZlZTdiMjViMDMwMjczZjc4ZDBiM2M5ZTI1NmM5YjFjZjFhY2VkM2M1YSJ9"
+        },
+        {
+          "resource": "repo://gcf/custom.go#L70-L76",
+          "version": "repo-lines-v1:sha256:cf3f71367875326aa94f86e5f72f3939843b9b355cba6659ebc611f4db716ccd:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWQ1ODEzMDFmYzZmMGZjODlmZmU3MzlhNzk3MTg2ODYzNmQyYjVmZTMzMzJiYzg3ZmM4MWVmZDk4NzE2ZjE2YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjRlZmM0OTQxOGQyNmRjZjEyOWIyMmE2YWEyMTEwOGNlZWMzNzY3N2EzMmQwOGU5ZDVmZWUzNWRkYTY2YmI5ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmUzMTQyZWI2YjFhMzJkZGM3MzAyMzk3NjlmM2U2NDdhMmNmZTJmNGIzY2Y1OWZkZjI0MGNjZDYwNjZkNDNlZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDdiOTA4NjQ4ODE4ZTViM2QxOTM0MzZlZTdiMjViMDMwMjczZjc4ZDBiM2M5ZTI1NmM5YjFjZjFhY2VkM2M1YSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0d1b21f28b9248e3987ac288d354794a",
+      "statement": "The default local base config names a Flex Template, but the script exports tempLocation only for the flex option.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/base/local/deploy.sh#L21-L36",
+          "version": "repo-lines-v1:sha256:1128c4a1ae8601455fd6448d9cae27eac716be0634c8d7bc97f2fe689dbda091:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxY2M4YTI4ZWYwNDg5OTViMGVjOTdmYzE5ZTEzOTFkZTYyYmY5ZTI4YTMwMzZjMzljYzc4MWZmNTQ3NWZmOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhZjBlNmVlNjRhMjAxMTI4YmJlYWM1ZWFhYTc1ZDk2YWZjZTIxZmI4MmRlNGMwNjA4NWVjNGJlNzRkZmQxMjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkyZTgxNTJlOWNmZjc5NzQ0Y2NlNGZjMGNlYTRlMDUzNjUxOGZkOGE3OGM3YTAxYzU2MTNhYjhlZDM5ODA4ZGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://gcf/base/local/local.yaml#L15-L20",
+          "version": "repo-lines-v1:sha256:9257184b89aea9245f4e682010884170bb89088a8ba9843a28622abbc8eb9ddc:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTk3YWIxODlkOWQwYTc2MTY3M2U4NjExZThlYzk4MmY5Mzc0Y2U2NmI4MmUyYTY5N2M2Mjg3ZTYxN2FhZjBjMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjQyNDMxNDE4MTQxOWRhNmRlMjdkNTZmN2I0ZGRjMjdiODcwMGQ2N2U0YWJmMGU2MTJjM2QyNTJiZDNhMDQ4NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmQxZTQyY2U3ZTc2ZDVjMWZjMjEzNmU1ZmIyZjA0MDZkODFlOTYwNzMwNzQ4OTE0MWY1YTIyNmQwOTJhZWZlMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_129149c1283149d4a3f666f24316eb83",
+      "statement": "A place skipped for a failed tool call and one skipped for reaching the tool limit give the same message.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L307-L314",
+          "version": "repo-lines-v1:sha256:52e817c8158ea89a3a92f87917403d3485ade3dc2fb81519d03433ab079cf71c:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTJjYWVjMmU4ZGZlNWY5MDYxZWRhNmU4ZWNiZjI2YWM3ZWEzZTcwYjJiY2JmZTllOGZiMDRiMDgyYWU1NDVlMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODgwMDVkNTcxMDZhMzYyZWIwMDBkYWYzZGE0Njc0YzgyYjUxOGZmNWEyZTJmNjdlZThlNzU3YTMzM2MyYWY2NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmU3MjVjZTdkOGRlNDhmNjViOTg2YjVlOTM0MGNjNDQ0ZDMyYmJmZmFmZTkxNzhjNGM4ZTRmMDU0ZDk2M2ZlOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmQ2MGJmMGMyZjkxNWQ4NGM0Nzg2ODc1MGVlNjU3NjYwMTM0NjBhOTJiYmZkNGEwNzA5NTViOTNlY2VjODY2MSJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/steps/data_discovery.ts#L189-L194",
+          "version": "repo-lines-v1:sha256:60465acb7e96548ae758055884872ffd5ef30c48d82c9d0db75b835fc396d695:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzllZWM2MWQ0NTQ3OTRkNjQzN2Q1ZDM0ODQ4NDc3NzJmNzY1OTY4OWY1NWZmYTkwMjdhMmI0ZDQ0Zjg0MmJmMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTZiMDQ0OTE0Njk3MjJlODM2M2E5NGU0MDQ0NTM4ZTAxM2EyYTIxN2UzNmIxZTU2OGJhNjBhY2I3YjRjOGYyZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2U4MDE0NjU2MTc3YTY3N2YxZmFiNDc1NjMyN2I0NmZiOTFlMDI1MTcyODdlNGEyNzU0NDFjZmNmODAxMGI2MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDNmNDAxYWE4NzhmOTJmZjY4Y2IxODNmMjIzZDAzOGQwYjljZWMzYmE2ZTc0ZmQ4MDhmMWY5OTJiNTkyMmM0MCJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/steps/data_discovery.ts#L225-L231",
+          "version": "repo-lines-v1:sha256:480a19ba6e80a9462ecd786927aa785382f493eb3153e841eb421a4eba131b99:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTZiNDA5YzFhMTZhZjdkNTQ1ZDMzN2ZjMmQyZDdmYWZlOGVlZjQxYjMzMjA1ZWU1NWQ4ZWU4Njk0YjhmNjk4NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWExZDFhNjMzOTAyMjljNzk4MzQ3ZTgzYTA0MDU0NDFjOTQwMDAzNTI4NGFkMTY4YzFiZjZjZGYxZDcwYTM3MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWQ4ZDE0NDVhNTA0YmU2MTA0MmVhOTk0ZTQyYWViM2Y4ZTBmZDE1OGVkM2Y1ZWIxMGM5NjkwMDYwYjRiZDRmYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b42728b7ad8049649e298839a68b3b6f",
+      "statement": "The manifest proto is a copy from another repository and its header asks that it not be modified here.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/proto/dc_manifest.proto#L15-L21",
+          "version": "repo-lines-v1:sha256:6d39e8a848ae2c1a6cac6d8f8fd834c854e08a3191d7928db6537fd7157ba4c0:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjM0YTFjODA0NDZjYzhlNjM3YjY4YmQxNjczZGU2MzliYmNhOTRiYjlhOTU2YjBmNjU0YzJmYjkxY2UzMzNlOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDBiZjUxYjE1NDYwNTQxNmVhOTQ4Y2YzMDM0ZThjZWE3NzBiNTA4ZWY1OGUzYWZjODY5YzZkYTY1ZTMyZjU0MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjYwNWQwMzZmNjAxNzU2MjhlYjdkZTE1M2U3NTVjMDAxNTU0ZTQ2NjE1M2E4MWVmMWZjMDhjNTJlYjYzYTkxNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTViZjYxYTg3NmJhNDM0Mjk4ZTM0ZDZmNDg0NGRkMDVhZmY4Zjk4YjY4ZDg1OTBhNGFhNTAzYTU2YmNjMThiNSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-27T00:41:04.869Z"
+  }
+}

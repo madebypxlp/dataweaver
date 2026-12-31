@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:39c6d8248f6b8f89b6c39d55f24dc5ccb07700a69850a61116fe90e43b85ac68",
+  "claims": [
+    {
+      "id": "claim_0ab4c47406ae4842a9e0e7786b317dcc",
+      "statement": "The token generator writes _tokens.scss, tokens.ts and colors.css, although the README names tokens.css.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/README.md#L35-L40",
+          "version": "repo-lines-v1:sha256:9a89c029c4a9361202e1eb5a858fdcf2f31a5d333d6fe22309be3eed7c6ac8ff:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjBlYzg0NGZhZTk4MzQxMmI4YmM3ZjViZjBhMDI2ZjQ0YWQ5NmYyNDMwODFjMGIxMjkyOWViZTRkOTg4MzUxMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjVhZmY5NmE1OGQxMjNhY2ZhNTdlMDY3ZmM2ZGNmOTg0OGE4ZjBiMjdiMTg4NmFhMTQxMzYzOTM5ODE1Yjk5YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjg1ZTYwMDZlYmI5NTM0NmJmYjJlMGYzYTk1MWYxNmU3YjA0ZTUzZjc4YzdjMjkwOTlmODNjYmU0ZTkwYzFmNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGE1ZDAwZWRiN2Q1NjQzMTE3OTMzZWM4OTNlOTg2YjIxNjVjZjM5YmFiODNhOGZhZDc3MDJjNWFiMGRjODg4YiJ9"
+        },
+        {
+          "resource": "repo://dataweaver/packages/tokens/src/generate.ts#L165-L172",
+          "version": "repo-lines-v1:sha256:fc45e69ad212c735e69f04ce3f753e7d5a9da7d30671cab980952592115e234a:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjkwNjk4N2NjMjFlMzc2MWY2YTJjYjVjMzgxY2RkY2FhM2YxYjJkZGYzMWFiMzdjYjI0MThjNDQyM2ZhMWE4NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjA3NTEzYTE4MTgyOTk3MWNlZTQyYzliMDhmY2IwYzUyNGY2ZmFkMDgxY2NjNTYzNGU2OGZjOGM0NWE2NDBiNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTgzMzEwNGVjZDliMTJlNDVkYTdlY2RjODkzNTk5NTMzNDNhNjJmZmJkMzgxMzQ5ZGZjYWViYjY3N2VhNWQyNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a9e1778737e44201a6eba6cddef211c6",
+      "statement": "CSS output keeps colour aliases as var() references while TypeScript output resolves them to constants.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/packages/tokens/src/generate.ts#L109-L125",
+          "version": "repo-lines-v1:sha256:21b94eeedefddf45ed87901523a8854f589f9fdb1eba88e84fb857d32eb066b1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyYTBjNGUxMDA1NDZiNzk1OTFmMTk0M2VjNWNmZDliNjg0YjczZWYzYTg2YTc1OGUyZjBkOGJiMmRmYmM3ZWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRkMjFlYTY4YWY5NTcyY2NmOWM0ZDFhYTE5NjY1NDA1ODc5YjA2NzY4ODE0ODRmOWRmMmRjNWE4MzY1NmQzMzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRiZWUzYjI5YzEwNjlmNmI2NWJkOWQ0YjhhZWQ2YWZlNjZiMmMzMWVkODUzZjY4ZmFjNjc1M2U3MmIwODU0YTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM3ZWQ4MGM5Y2I4OGFkYTgyOTRmMDE5ODBjNzkwMjhhNDM5YzFjY2FlYzk4MWFkYTE0OWUyZDBiMjhkNjk4YmYifQ"
+        },
+        {
+          "resource": "repo://dataweaver/packages/tokens/src/generate.ts#L142-L163",
+          "version": "repo-lines-v1:sha256:7cd64bf2185bf8bcb2aa1a6805ee966008ef23396814fb83e3da4470be94bdc9:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4ZjAwNWNjNzQ4NGRmNTk5NDExMjM4YjhjNjMwNmY5NzdkZjA5N2YwYjJiYThlOTczOGU0M2IxYWIxNzIwNGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMWQxYTYzMzkwMjI5Yzc5ODM0N2U4M2EwNDA1NDQxYzk0MDAwMzUyODRhZDE2OGMxYmY2Y2RmMWQ3MGEzNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE4MzMxMDRlY2Q5YjEyZTQ1ZGE3ZWNkYzg5MzU5OTUzMzQzYTYyZmZiZDM4MTM0OWRmY2FlYmI2NzdlYTVkMjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVkZWZkNDg2YjdhZjUzMmQxZTA1MTk1NTVlZWY3YjljMmU0ZDJmNGIwNTM3ZDVmYzVmNWI3ZTVlZDc1YjZjMDQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2d2292d4193344bb8a4ca7642e182d03",
+      "statement": "An alias to an unknown colour token makes the generator throw.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/packages/tokens/src/generate.ts#L42-L50",
+          "version": "repo-lines-v1:sha256:99791eaf0b393aa4a0642498d142e7b480dba9fd428a571bd24313de07eae3e7:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODg1Mzk2ZDhjMjc0NmJmYjkxZmJkYWI5YTQ3MWQ1ODM4Yzc4M2M4ODE2NmUzNTJlMmE5NjRjYmE2NzM1YTBiMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWExZDFhNjMzOTAyMjljNzk4MzQ3ZTgzYTA0MDU0NDFjOTQwMDAzNTI4NGFkMTY4YzFiZjZjZGYxZDcwYTM3MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmQ5OTBkMzAyYzJkNTA5YjA3M2M4YmMwZTI3NDk1ZTU2MjJkNzM1NmY5M2MwZmQxYTJiZTBlMmY2MmFlYmJmYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDQxMWI1OWJmNzNkOTdlN2UxZWEyNDgyZTk3OWVlNmY0MDFmMTUxNThjZTJlODU2Mzk0Njk4ZGI1M2ZkN2NmMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_74b0ffa6efcf4b53abf00565f144a387",
+      "statement": "The shared Sass includes are injected into every Sass module and include the typography mixins, contrary to FRONTEND.md.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/FRONTEND.md#L247-L248",
+          "version": "repo-lines-v1:sha256:01f9db6bf150d3c8e64d98d09680f65e9fcfb0f3d0183b42b0c7549b00d66fd5:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTliMGY1OGMxMzQxMTE5ZjUyZjQyNzRmZGJhYWRjOGI2OGJlYzZkYmI1MzRmOGFmYmE2MWY4MWIyNDQxOGU5OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjExM2ZkMDc4MGNkMzQ3N2ViNTVmYmU0NjMyN2Q2OWVhOGU1ZTljMWIxZmMzMTUxODY2NTYzN2EzYTdjZDE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTgyMDRiZGQ1MDEzODE1MmM2Mzc4OWQ2ODRjOTY1ZjMxNGU3ZmYxMTUyOTNmNzVkYjBhMzgwZDExYmU3MmViYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjRmMGI2ZmFjYmZhYjc0ZTk2YjU5OTUwNzU4MjRiMjQ2NjI5YzZlNmE3NmU3MTYwNDQ3OGQwOWUyODZlMDhlYSJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/next.config.ts#L13-L19",
+          "version": "repo-lines-v1:sha256:6463ecb4cd0c61d526246bec84ec203af9c426d485b7fcfb2442657d16c4b2b3:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUxZTMwYTJkNmFhMTczZWIwODM2MmFmNDI2NWM4NTRiMDQ5YTgxNjM4MWJmOTg0Mjg5YTA0YzAzMzZkMDkwMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1Y2QyZmI0ZjNkZjg4NDUxNTI1NWIzOTUyM2YyZjhiNTQ3MmJlZWE5ZjU2NmZmY2EyMDRkYjgwMjU2MTA0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzkzNmMwMzNiYmY2ODlkNTdmMzA0YmU3NTk5YWZjNWJmYzgwNWNmZThjMDVmMTNiZTE2YTRhNDVjYjM1ZDkwOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzU1MGY4N2M5NGFhNjYzNTJjNDNhMmQ3NTBlZjhjYTc0OWRhNmFmYTY1OWRkZmMyMzU3NTk1MWVlYTk1YWYxNyJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/styles/includes.scss#L1-L5",
+          "version": "repo-lines-v1:sha256:6235ca8d25905cc9819cd7cb2884e7bf7de5f1639a4ca0da12f73b987106b031:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjQxOWUyODBmNjY3MTFlNmMyOGQxMzQ4ZDk0YjU0OTQ1MTg1NGM4NGE0YTRlY2IxNjk3ZTQ3NTFlYWU3N2JiZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzcxYmQ4MDJiYjg1ODRlYzQ2Njg3ZjVlMDMyODdiNmU1OWNiYTA4MmY2NjRiNmQ1OTM3ZjAyYzVjNGI1MGMxZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_eabd91a0d1a64fe38094b3932983b460",
+      "statement": "Biome forbids default exports outside route and config files, parent-relative imports, any, and non-null assertions.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/biome.json#L112-L123",
+          "version": "repo-lines-v1:sha256:df5eecfbb403069022c7c659b2e485e354ba8f7ffd683b257110166a1bb18348:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhODQyOGFkYTVjNjFlNzc0YTQzMjMwM2RmOTczNDU2YTcwOTU1MWYwNWRmODFmODVkMTA1NWNiY2M5NWUwYjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwNjQ4Zjc3ZmQ1YTljNjNiM2NkZDBhZjQ5ZGFhMTI5OTIyMGI3NTQxZTg4Y2ExN2VmZTFhNmExMTRiOWZmMmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZiODlhZDA5ZDQwYzNkZTQwMWY3Yjg3ZGNmNjk0ODQ3Njc0OWE5MmMzYjIxNmRhMDA2OTQwMDJmZWNmNGEwZDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEifQ"
+        },
+        {
+          "resource": "repo://dataweaver/biome.json#L24-L84",
+          "version": "repo-lines-v1:sha256:3163a41895fe25184aaf9a9d01e6510a96fcf019f1383c4a8f05350813fde6c9:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4NmMyY2M0YzI2NDg3YTM5MTMxODkyZjVjYTY2MzY3ZWZkNzBhZjk1NTJkNTA4ZDVkYzUyZDA5OGUxMjBiNTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5NzhlMjUwM2I4Y2YzN2EwNmY3ZDZmMGEzYTZiNmZlMzU2OTFmYmNhYjUwYjg3NzVjYWI2ZmFiYzcxYzU5MmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM0Yjc2ZTA0MGY1MjI0YTNjYTUxZTAyZWVkYTRhNjI0MjY3MTA0MjhlMDM4MGUyZTA3NGQ4MzY2ZTViMWYzZjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ1Zjc0NmMxMjdlODczMzc3MWIwYzA0ODQ0NGVjODJjOGEzYjkwOWI3YjdmMGU2OTVjZDRhYzEwZTFlN2VkZjgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8e2f4546f46145ffa3590e90e814d1c7",
+      "statement": "The card elements import the store and Atlas scope modules, so they are not independent of the canvas feature.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/elements/card/chart/chart.tsx#L18-L21",
+          "version": "repo-lines-v1:sha256:71318c665eae05c71f3fe9b0cf6bce39b931e3f5a6dcc4723fd4106a96c8d213:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTdkODk5ZDc2MGY1NDk5YTNjZmNhNWExN2M5N2JjNjdlN2EwN2M3MTk4MTEyNTZkNDQ0MmI1YWZhYjg4ODZmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjlkMDZiNWNkOGIwMTBiOGVlMjY1ZDAxZGFiYTJlOTU4YWZjNzhiMmFmZDY1NWUyOGNiODljMDcyNThkYTQxYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjM0OTBmMGRiZmI2MzcwYWE3YjBkNjFiNDY0NzA0YmIxN2VhNTUyMjNkYmIwMTM5ODgxYjdjN2M2ZTZhN2IwMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGFlMzQ3NmJmYzRkYjJhM2MxZTMxMDc4ZWQ4ZmFjNDRhOWQzMTYwMzRjZmQ4NzZhYzllOWY2YzFlODhmZDRjMCJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/elements/card/text.tsx#L14-L17",
+          "version": "repo-lines-v1:sha256:cf5721439854913a87de26c5c3083bd69ac9c3e4158114e0df037d22ae31b7e7:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzA3MzJiNjY3MDYzMGVlNDg5M2Q2ZWI4OWM5OWExMjM4Njc3ZDg1ZTc1YmM3YmIxZjIzZTljMTYyMmYxYWE5ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjlkMDZiNWNkOGIwMTBiOGVlMjY1ZDAxZGFiYTJlOTU4YWZjNzhiMmFmZDY1NWUyOGNiODljMDcyNThkYTQxYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGJhZmI0M2IyMzUxZmRlMDE1YWE2OTI3MmUyMjZlZjZjYWFlYmRhNmY2NTJmZDU1MDExZjEzMzc0MGFhNzA3MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjc2NzM4MDViZDMwZDgxYzQ1ZjBkYjQ3NDFjMTk3MmM1YTE3YzU0Yzg0ODJiMGQzNDA5MDJlNmVmZWE1MjY4YyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_935dea66aa2b4b3d801134e71a83b2f1",
+      "statement": "The lint command runs type checks in each package, then Biome, then Stylelint.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/package.json#L11-L16",
+          "version": "repo-lines-v1:sha256:2a41ed02f55ae001a9d5677adda086727ec42db63082e9e8bdde2b351ebd4027:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjVmYzdjOWY3NWIyMGRiMmQ4YmYzZDEwYWZjOGIyYjdhMDI2OTc3MzNlYTAxYWYyYjQxZWExMDE0ODkwYzRiMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmNkYzc4MjI1YWViZDYxZjIzZmNmZGExZTVkZDRkMmI4MWY1MTA2ZTk5ZDg5Mzk0MWU2MmM0NTE5NGZhNzk1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWFiNmY1NzE4OWVjYTM0ZGY0ZDMyODc0NTk2YjAyMzJlNzFlOGZkNWZlNTg5OTc4NTU1MDM2MTEyYmFhNjVmOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzllODIwMGY0ODMwODI4MGNiMDRlZjE0MTRjZDdhNTA3YTY1MDM5Y2RiOWZmYzYxNjRlZmI4MTNkZThkYjg1ZiJ9"
+        }
+      ]
+    },
+    {
+      "statement": "The dev and build scripts do not generate tokens; only prepare and generate:tokens do.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/package.json#L8-L18",
+          "version": "repo-lines-v1:sha256:19981d58d689c1984733e290f75655882b391eaee482105a7e867bb1c6bbe9ba:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiNDAxM2E0NzFkMWM3MDU3MzMxODkwY2RiNDczOTk2NDYzZjExZWZkMGUyNzQ1ZDdiZjdmZTdjMTNlYjdlZTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlODhjZThjYzY2MDFmODExNDhiYWM2NDA2MTMyNTQ2NmNjZDMwOGJkMTFmYjE4ODcxM2U0MTM3MjQyMTY1ODEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIxYmQ0ZGViYmMwZDhlYTllMzg0ZTRjOWY2NzAyYWI5ZTcxZjNlYjI0YWMxMjdkYTc1YWMwMWVjNGZlZGYxNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2MDZhNDc5OWNhMjA0NDhiYzg0MmNiNDM5MzRiZmE5MjBmZWEzN2Q0NmY1Y2YwNmIxNzNlYjljMWE0NzgxMGYifQ"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/package.json#L4-L9",
+          "version": "repo-lines-v1:sha256:1d8ab71190786b3b9a457526ff36576e127e907b85dee31f1b341aed460334a5:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQ4MzNkNTk0OWMwM2E0MGNhOTUyNDkxNjEwYTY2NTk2NDRiM2FhNDY2MzYyZjc5OTAyMGRiZjE5ODE1NDdkYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1Y2QyZmI0ZjNkZjg4NDUxNTI1NWIzOTUyM2YyZjhiNTQ3MmJlZWE5ZjU2NmZmY2EyMDRkYjgwMjU2MTA0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGVjN2M2NTY5OWQwOGZlODYxNDVkNGM3OGVkZjY0NDc5MjQ2OTU4ZDlkOGIyNDJjMmU2MzY2MmI4MDMyY2I1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjZkZmQ0ODllNzBhYWJkNTdlMGY5MDA3MmNkNDM5OTZhZThiMjZhMGE0M2I2ZDQ0NDYyNzhmYjc4N2EyM2FlOCJ9"
+        },
+        {
+          "resource": "repo://dataweaver/packages/tokens/package.json#L9-L12",
+          "version": "repo-lines-v1:sha256:b7c971481c3ce24441b3a7ea3ab15acf531f5d552c1aeb79eb644d3dcd3a6a38:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQ4MzNkNTk0OWMwM2E0MGNhOTUyNDkxNjEwYTY2NTk2NDRiM2FhNDY2MzYyZjc5OTAyMGRiZjE5ODE1NDdkYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1Y2QyZmI0ZjNkZjg4NDUxNTI1NWIzOTUyM2YyZjhiNTQ3MmJlZWE5ZjU2NmZmY2EyMDRkYjgwMjU2MTA0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTMzYTlhNzk0M2QxMTM3YzdlMjY4NDA2NTE4N2I3ZTAxNWFlOTNlNTE4Y2Y4MzQ1NDZhZGFmN2U0NTQ5ZmRhNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEwNTZkZGVmOGNjMWFmY2EyNzdhNDgwNTc1ZGY5MjY0MGQyYWFiOWJlNzUyNDM5MTJlMDY3Y2RiNjhhNzMxMSJ9"
+        }
+      ],
+      "id": "claim_280f9c6562fa4fbcb866a8632fe35f31"
+    },
+    {
+      "statement": "The breakpoint mixin emits nothing for a name other than tablet, laptop or desktop.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/styles/includes/_breakpoints.module.scss#L4-L24",
+          "version": "repo-lines-v1:sha256:c9351d3e94ba808f18ff48d8ad031bc70fc2defdd0892f9fff511b5f28b93226:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1Mzg2ZmFiMzgyNTRlZWZlMzBmNTVjYTYzNzNlNzk4YzY0MThkZGRkYWY4YWJmMjdhNTU3Y2M5YWVkMjk1OTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxZTJlMDkzYTU2MDE0MjEyYTVjZjQ0MDdhZjZiYzAxMWEwODM2OTY1MzVhNTUyMmYzMGEyMjBiYTU5MmVlN2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ],
+      "id": "claim_07315b6efe154a218231c7fbdf4c289a"
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-27T00:41:04.869Z"
+  }
+}

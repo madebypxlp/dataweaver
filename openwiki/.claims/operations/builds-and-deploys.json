@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:4503ae56a1d8ed3342997f8d7931f9e39b9be5e0eb65a0d4962a3ab4c9ca67a0",
+  "claims": [
+    {
+      "id": "claim_b4512e6569a54fdc839437d639654633",
+      "statement": "The Data Weaver image is built in stages, copies only the Next.js standalone and static output, and runs as a non-root user on port 8080.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/Dockerfile#L3-L62",
+          "version": "repo-lines-v1:sha256:b519d6d938af8d818c7905794b466797c445d38331e0871a5f755e217886dd88:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAzNzYxNDFhMThlYWM2ZDQ1OWRmYTY0NzliYmEyM2IyNDFhNGY2MzFjNjZjNWRlODEwZjYxNzIyN2NlNTI1MGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5Mjg2ZGI4OGRmZGVmNWYyMTVmZGFhYTg5MjYwNzk2MjQ1ZDFlNGIzYTExNzNiODczNWEyMGY3YzMyZjZjMmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc5MGUzMmFlOTZjZWIwYTE4NTUxMjEzNWJjZGVlN2QxZjU2NDJmNmIxN2YyNGZlZTI4OGRiNWNjZjc1N2ZiMjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "statement": "Both Data Weaver release paths deploy to one Cloud Run service with the Identity-Aware Proxy flag.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/cloudbuild.dataweaver.yaml#L18-L35",
+          "version": "repo-lines-v1:sha256:0d190e68370b84bf020e1a51596f41de150b42adfa02d10b10fd32ddc80d880e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiZjE3ZjY1ZGUxZTdhYmFiNWFjODUyMjMzMWMwZDEzODkxMDZmZTg2YjE1OWFlMjQ4NDNlN2FiMzBkYTk5ZWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEyODkyNmY1NjZmMzdlYTc2MGI2ODAwNWVmMzQ3YTQzZTE5MmI1ZmNhYTJlNGMzOWI0MmQ5YTFiYzNkMzRhMTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE3MmE3NmJmYWJkMDQ2MGJkZGRmOTY0NDExYTZhZGQyYjliZWE2ZDJhZGQ0MmVhNGJjM2IyYTM1Y2FjYjRjYjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2MjFjOTRiYTc4MzBmYTdkODMyZGY1ODY5ZDZkZTA0YjcwZDcxN2NiZjAxYTljYjY5MmQ4YjQzMGYzYTM3NzMifQ"
+        },
+        {
+          "resource": "repo://dataweaver/deploy.sh#L29-L38",
+          "version": "repo-lines-v1:sha256:51b2a70c469f6596e67c2d00b6eac811bee0a841ee6847882494beb9f1068ed4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiMDI2MzM2ZGMwNGE4OTljNDlhNDI5MDY0NzYwMjU2OTlmOGQ5ZDlkMjA5NWRhZTAzOTdjMjU0ODJlZmJiNmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRkNjg4YWMxY2NjMDMzMzQ4MjJlMjZiMDYyYjJhYmZhYmQxYWJhMGNlM2Y0M2Y0NTQ5MGY3YmJhNzUwZjc0MmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI3N2JkM2Q3NGFhZmQ2NTEzYmEwNzQyZDg2NGU0NzNmMWZjMTQzOGUyMDlmNWQ5ZTEwMzQ5ZWQ5MDAwOWQ3NTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ],
+      "id": "claim_b21d74ebc1644d999f7aea423e758af8"
+    },
+    {
+      "id": "claim_4c3ae90ca9a4417489c75cebcd798562",
+      "statement": "deploy.sh tags the image with the current commit but submits the working directory to Cloud Build.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/deploy.sh#L5-L27",
+          "version": "repo-lines-v1:sha256:a504e315c6dc491b696f7e41df069c6399b55eb40fcbdc2c901e1cfb61811cb5:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxMDAxYTM3NzFmZjg2YTQ3YjI3NGU5MmI4NTM4YTMxNWIzOWQzYjVkYzVhMTRlODk5MGExNTUwNTNhOTJjYjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjNDFkYWE4ZGE5ODNkMjU5YmQ4MDcyN2M3MWI3NTNmNTk0NzU4MmM1MzZjM2U4YTQ2ZDE1MWU0M2Q1NWVlNDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEyNmFmZmQ1NTZkZDIwOTk2N2Q1Mjc0YTExZDFmYTI3MjkwZTU3ZmZmZGM4ZDM2YTNlNmJiMmIxMzUwOTk0ZWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEyOTVhZGRmYmRhMzZkZTExMTJiZjBiNWYyNGUyYmRhZGM5YTMxZmNlZmJlOTQxNTEyMDY1Y2MxYWQ4ZDc1MzgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f192f1d2330b4a2f97be802b83aadf51",
+      "statement": "The server reads prompt files from src/server/config relative to the working directory at run time, and next.config.ts has no setting that lists them for the standalone output.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/next.config.ts#L3-L41",
+          "version": "repo-lines-v1:sha256:5ddc62d86810750b79b26851bd7fe730b23b6c2cceddfd8e3511bb4d2bace000:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5M2NlYjM1NzJkMWE3NDI4YjJlYzUwNTMyMGY3NjU0MzVmZTEwNzBlNDYzYzVhZTFkMmU2MWM2ZTgyOTdiMGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMWQxYTYzMzkwMjI5Yzc5ODM0N2U4M2EwNDA1NDQxYzk0MDAwMzUyODRhZDE2OGMxYmY2Y2RmMWQ3MGEzNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4MjIwMTUzNThmYjdkZjdjZThmNDc2MTgyNWEwMjk3NjA2YTJjM2IwNTk2Mjk5MzIwNWU5NzhlNWQ4ZDRjNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2YWZkN2RlNjZjNDVlNGM2ZTQ2ZTk5NTkxNzc0NzNiMDM2ZGE1NTZjMzZiMTc2YWY1OTE4NmE3MTY5MmNmNTkifQ"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/config/index.ts#L118-L120",
+          "version": "repo-lines-v1:sha256:3ea0fced2ca1386048e4e5a0f08439bd6c44008285626c0b5fff08ccb9cf1536:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2EwNzY4N2Q4Yzk0YzljNjJiY2JlOWY4OGFjZjYyMzk0MzFkNTEzMDI3YjI4YWRiMGMyZWMwZWFjNGE1YTYyNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjc3ZjU2ZjBmYTE4NmNiYjE2MGJkNzA3NjRlZTI1YjYzNDBmMDNlNDRmMDRiZDM1YjE4ZmVhZDU0ZGU4OWRlMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjYxNWVlMjAzNzRiMGRkY2U5ODRkMTQ5OTBkZjI0OWFmYjBiM2U0MDE3NjA1YmY2ODdkNWJhMzdjYWRlNzc5OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDk0OTk3ODlkYjQyM2MwNDg1ZWZmMDAxYjMwYTMwNDg2YTA1YmNjYTZiMzcwZGI1NWUzMDYwZjA1Mzg3ZmFkYiJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/config/index.ts#L68-L81",
+          "version": "repo-lines-v1:sha256:505c47401989f4a2ad842ff56d03d6218141711be6e04e5eb073faa90c058ea7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkMmRjZTQ3ZjY2NWQ4OTk4MmJiOWFmMmY2NjYwNjk4NTIxZTUzNTc0YmU1ZTJkY2RmZTQ2OTMxZTc4ZWQzYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1ZWYwMWJjMDhkYmMzYjYzZTRlNzVlYTNkMjZhNWI5NDE4OTE4NzdlMjdhZDg5MTMyOWM4NDExZDdkOGRjNGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRmZDE5YzcyOTk1NzIzODQ1MmFiMzE0Nzg1NTQ3YTM1YjYxZTlhZDEzMTA3MTE5YzY0ZjQxMGIzOGFkYWVhOGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ2MDE3NzVjYzc0Zjk1NDQxZjcwYWNkZGFjMzBkMWU5NGI3Zjg2MGMzNmI0ZmE1ZmIzOTkwMDY5NWJiMDYyN2IifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_340c4cb4966a42b0bf3c985f3bf3e06c",
+      "statement": "Cloud Build deploys three custom function projects by calling the custom deploy script.",
+      "evidence": [
+        {
+          "resource": "repo://cloudbuild.deploy.yaml#L15-L24",
+          "version": "repo-lines-v1:sha256:0dac081c665ae91cebd8d21a190952199214e52d6b8a8019997aac6f6c0fd49e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjM2I1ZGFiZDk5YTk1MDY1YjA4YTRmZjFlM2Q0Mzg2MWE4NDdmZGU3ZTkxZTdiOTE2MDg4YjE3NDZjYTEwNGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyODkzYTk0YjA3NjhmODQ2ZmRhNjJlODc2MTI1MjYzYTE4MzNjNjkyNjY0MWJhYjgzZTk0Y2E0OWJhOTE2YTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkMWU0MmNlN2U3NmQ1YzFmYzIxMzZlNWZiMmYwNDA2ZDgxZTk2MDczMDc0ODkxNDFmNWEyMjZkMDkyYWVmZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9dae9729cfc2493d95b6cee7d25a4bc4",
+      "statement": "The custom deploy script requires its argument to match the projectID in the config file of the same name.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/custom/gcp/deploy.sh#L19-L31",
+          "version": "repo-lines-v1:sha256:6b6f7fe6ce39049d1809e1f7652b07a08bb66732b3c2e7dd716d3494d0d5106c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlZGU3OGVlMDU5OGE2YjlkODRkMDJmMmVjMjVmMzE0Yzc1MzVmNzFhZGVkOGZhODFmNWNkNTJiNDMzNDBjMTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmN2NlMjAwMjM0YzI0ZjM3YjQ4ZDdmNWE4MTZiZGU1ZWZhNGFhZGEyOGJlMzExMzlkMzU1MTc1Yjk4MmM4MTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFmZmM2MGNjYmZiNDcwNjA1YTI4Njc1MjBkY2RmYmVkMjNiYzE2OTBjNDM4ODQwYTkwZmU2MWEyNDcwOWRhZWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQyMjY1ODkwMmRiNmI2ZDg3NDE2ZTllOGUxOGZhNzdlMjgzNGJiNmZkYzgwOWMwN2EyMjljZTBkMTQ1MmVmZjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d690f4e6fc144e9881f9214a5f6e2a93",
+      "statement": "The functions deploy on the go116 runtime while the test step uses an unversioned golang image.",
+      "evidence": [
+        {
+          "resource": "repo://cloudbuild.test.yaml#L15-L25",
+          "version": "repo-lines-v1:sha256:786113df21278e8114a6d5546248d5834fee13e1d1d6c8914d00cfd23e06783e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjM2I1ZGFiZDk5YTk1MDY1YjA4YTRmZjFlM2Q0Mzg2MWE4NDdmZGU3ZTkxZTdiOTE2MDg4YjE3NDZjYTEwNGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4YTBkYzNkZDJhNWMxNjkwOGIyODk4ZmE4ZWI2NDZkZjVkYjZkNTU2YWI3YWVmMDlmMjM1MGJmY2FmMTVkNDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkMWU0MmNlN2U3NmQ1YzFmYzIxMzZlNWZiMmYwNDA2ZDgxZTk2MDczMDc0ODkxNDFmNWEyMjZkMDkyYWVmZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://gcf/base/gcp/deploy.sh#L39-L45",
+          "version": "repo-lines-v1:sha256:7d8950490b4525681fba12b950b8e858c6c045ea10ef995c5e807c0d9ff22f62:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjA0ODE4NDQyZjJlZWM5YTYxNDM4YzliYjg1OGI3NjY0ZDIxNjg0MjdmYmE0ZDZiOGMwYTQyMTE3NjkzMGM2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjI5OTc4ODk3NzU3MDQyNjdiZDRiYjU0YzlmOGY4YTBjNTE5MjNhMWRkYTY0ZjJkMTkzYTA1ZmQ3ZjlkZmFmYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDIyNjU4OTAyZGI2YjZkODc0MTZlOWU4ZTE4ZmE3N2UyODM0YmI2ZmRjODA5YzA3YTIyOWNlMGQxNDUyZWZmOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://gcf/custom/gcp/deploy.sh#L36-L43",
+          "version": "repo-lines-v1:sha256:062f8d3f08e6dbbea817e8a48107b0af049325d4cd8c1eb687ed7101c2ab6e6e:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTNkYWRjNTJlMGQ2ZDc1Y2M1ZTlhMGZhMmFkYTJiM2JhMWViMjFjYTY4YTIzMmQzNTIyMmUyODNlYTBjM2YzYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjI5OTc4ODk3NzU3MDQyNjdiZDRiYjU0YzlmOGY4YTBjNTE5MjNhMWRkYTY0ZjJkMTkzYTA1ZmQ3ZjlkZmFmYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjkxYzEwYTc5YWFmNWFkNmNhYjgyYjI2ZTVjOTQ4OTMxN2U4YTNiNzVhYmViNWFkNzUxODQzNmY1ZjQ1YjYwYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiJ9"
+        }
+      ]
+    },
+    {
+      "statement": "All Data Weaver service settings can be overridden by environment variables, and an unset one falls back to the default file.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/config/index.ts#L76-L102",
+          "version": "repo-lines-v1:sha256:22171ef824749cf4fb4afaece671c7303b28fb4165b55fd711a171bd7a052362:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiODBlZTQ1ZDQ5MGJjZDE2Mzg0ZTk4NWIyMTAwODAzM2UyMDM5N2YxOTljODc3MzE5ZWI3M2MwMWZhNmI5N2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyYTJjYjI1YTEyMmI0NDIyMWE2MjM0ZWM2NjBhN2I1ZmI3ZjliZGU3YjNiOWUyYjNjNTU5YTBkOTZmYWM3MzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE2OTU1MWMxMjdkNDk1ODdhMzgwZDUyMGE0MGFiOWU2NjYyMGQ4YzJiMWFiYWJjMTgxZGFmNWY1YWU1ZTZmN2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3YTEwMGNkNjYyMjg5ZjIwMGM2M2VkNzJjY2UwZGI5YWVmYmVlZDk2NzU2YWM3OGFhM2Y3OWEyNzRiNmNjMDgifQ"
+        }
+      ],
+      "id": "claim_4bb3a2ab67324dfaa4c444bc692f33a0"
+    },
+    {
+      "statement": "Both functions require projectID, instance, cluster and dataflowTemplate; the base function also requires dataPath and controlPath, and the custom one requires bucket.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/base.go#L28-L53",
+          "version": "repo-lines-v1:sha256:83fc7d67f3458ec9fa4f78dab2722a38aaba35613b5814ea4893f92a7cfa4acc:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0ZTY3MGU3MDIwYzdkZjk2ZjM2YTA4MjM0ZDRmZTUyYTc1ODhhYzhjMjBhM2RlNTMzMzNlMzRjMDQxMmZkNjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2RhODJkYTYwNjIzOGUwNWU2MjM5OTU2OWM1ZWUwMzk5MzQxOTY0OGFlNWQ0M2EyYmY4Y2Q2MzQ3ZjgyNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjViN2FjNGQ1MDM3ZDdjYTBiZmU3ZWQyOWUzZTcwMTExYzFmMjhlMjkwMjcxMmM5NWM4ODZiZmVjMWQ1MzAxOWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk2MTRmZTIzNmFlOTM2YWE0MDNiNGEzMzBlMzFiNzA3OTgxODViMjRkNTIxZjUxZTI0NDkxN2M5NzdhMDhjOGYifQ"
+        },
+        {
+          "resource": "repo://gcf/custom.go#L34-L54",
+          "version": "repo-lines-v1:sha256:c1a1e0d78f64987cf5dbd70a62af24128e10ccd4420133098903573651134538:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0ZTY3MGU3MDIwYzdkZjk2ZjM2YTA4MjM0ZDRmZTUyYTc1ODhhYzhjMjBhM2RlNTMzMzNlMzRjMDQxMmZkNjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2RhODJkYTYwNjIzOGUwNWU2MjM5OTU2OWM1ZWUwMzk5MzQxOTY0OGFlNWQ0M2EyYmY4Y2Q2MzQ3ZjgyNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY1ODM3NDkxMWViYWZhZTQyZWE0NGNhZDJjMjM4YTBlZjc5NzM4Yzc3Mzk1Y2MxZmJmMGE3YWZiODI1Mjc1YjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFlMzZmYmExZTUwNjJmNDhlZDEwM2M1NGYyNGJhMTBmY2ZjMTg4NWRkYzZkMDBmODY2MjRhNDRjY2Q0ZDM4ODkifQ"
+        }
+      ],
+      "id": "claim_68da5ee73460416e8ca82c5c81244e77"
+    },
+    {
+      "statement": "controllerTriggerTopic is required even when isLocal is true.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/custom/handler.go#L29-L34",
+          "version": "repo-lines-v1:sha256:f6f2d05494a1c37137b987f45b4e342d969db64e4760a6bf28c1591ae1d1a62d:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzRlNjcwZTcwMjBjN2RmOTZmMzZhMDgyMzRkNGZlNTJhNzU4OGFjOGMyMGEzZGU1MzMzM2UzNGMwNDEyZmQ2MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjdjZGE4MmRhNjA2MjM4ZTA1ZTYyMzk5NTY5YzVlZTAzOTkzNDE5NjQ4YWU1ZDQzYTJiZjhjZDYzNDdmODI2MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWUwN2U1MzQ5OGIwNzJkMzU3ZGI1NDc5M2YyNzk3ZjM2ZDczZTNhZDAwYjYzZjhlOTM1Y2Y2Yzk2ZDhhNjg4NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzRjZjE3NWQ4YzMxYjM3ODhlNTg5ZjliZTM1ZmFiYzg4M2QxMTI0MjIwMTI3ZjFlOGVlNzVjMDRiNzIwOWI2ZCJ9"
+        },
+        {
+          "resource": "repo://gcf/custom/handler.go#L60-L64",
+          "version": "repo-lines-v1:sha256:096014b045fe487a6fa09caeb2fb1a1d8f38a6100dd8e9e5ab3618dc7ec170d6:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmRlZmVhNDZiZmE2OWU2ZGM4MWQ0MzI3ZDhiYmM5OTllN2ViM2MzZGY5NjczZGE5OTY0NjE1MjRlYzNkZTBmNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjdjZGE4MmRhNjA2MjM4ZTA1ZTYyMzk5NTY5YzVlZTAzOTkzNDE5NjQ4YWU1ZDQzYTJiZjhjZDYzNDdmODI2MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTg2YzU5OWRjMjQzMWRjZTI0ZjcwNmNhNWNiYTFmMjgxZjU5NTk1NzFhZmEwNGMyMWI2ZjU1ZTkyYzUyMGQ4MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzIzZmU1NmYzM2U1NDM1MmRhNmU2N2NlOGRmZmEyMzBjMTc1ZTYwMTZiNTU4OWExMTFjZTNhODU4MWZmMzMyYyJ9"
+        }
+      ],
+      "id": "claim_d380aade919a42768707f0d50eecdae1"
+    },
+    {
+      "statement": "Only the custom deploy script reads gcfSA.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/custom/gcp/deploy.sh#L19-L20",
+          "version": "repo-lines-v1:sha256:fed5e419f773370a075f940ea7509d5ad6543fc16dcd9449529bbab4c5b2e97d:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2VkZTc4ZWUwNTk4YTZiOWQ4NGQwMmYyZWMyNWYzMTRjNzUzNWY3MWFkZWQ4ZmE4MWY1Y2Q1MmI0MzM0MGMxMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2VlZDhiNTVhMmE5YTdlYWE2YzAwNmRjMGVlYWRhM2Y4YTNmYTUzYTM5ZmZiMTg1MzE1NzA3MWYwMmVjMWQ2NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWZmYzYwY2NiZmI0NzA2MDVhMjg2NzUyMGRjZGZiZWQyM2JjMTY5MGM0Mzg4NDBhOTBmZTYxYTI0NzA5ZGFlYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDQ3MzQ3MGRiMmNhOTliMGI5YzFjMDZlN2U1MmQzY2JkZDVjYjQ4NzUwZmI3M2I3NTJlZDFmZDQzNmE5ZWRkNSJ9"
+        },
+        {
+          "resource": "repo://gcf/custom/gcp/deploy.sh#L36-L43",
+          "version": "repo-lines-v1:sha256:062f8d3f08e6dbbea817e8a48107b0af049325d4cd8c1eb687ed7101c2ab6e6e:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTNkYWRjNTJlMGQ2ZDc1Y2M1ZTlhMGZhMmFkYTJiM2JhMWViMjFjYTY4YTIzMmQzNTIyMmUyODNlYTBjM2YzYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjI5OTc4ODk3NzU3MDQyNjdiZDRiYjU0YzlmOGY4YTBjNTE5MjNhMWRkYTY0ZjJkMTkzYTA1ZmQ3ZjlkZmFmYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjkxYzEwYTc5YWFmNWFkNmNhYjgyYjI2ZTVjOTQ4OTMxN2U4YTNiNzVhYmViNWFkNzUxODQzNmY1ZjQ1YjYwYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiJ9"
+        },
+        {
+          "resource": "repo://gcf/base/gcp/deploy.sh#L31-L45",
+          "version": "repo-lines-v1:sha256:8d34de4cfc11f295ca2c075c4bbba68b5632e75eac13bc530582156f0ee2c7e0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwOThlYmI3NTlmNmEzZmU0ODkzOGM5OWJkNTFkODU1ZWFlMWM4YmIxNWI3MWQ4MzVlYjU3MGRhNjI2MjZmOWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyOTk3ODg5Nzc1NzA0MjY3YmQ0YmI1NGM5ZjhmOGEwYzUxOTIzYTFkZGE2NGYyZDE5M2EwNWZkN2Y5ZGZhZmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFmZmM2MGNjYmZiNDcwNjA1YTI4Njc1MjBkY2RmYmVkMjNiYzE2OTBjNDM4ODQwYTkwZmU2MWEyNDcwOWRhZWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ],
+      "id": "claim_7394fe4ee6594c1b820af4d2c04ab028"
+    },
+    {
+      "statement": "The runner image copies only the standalone and static output, not the public folder.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/Dockerfile#L52-L54",
+          "version": "repo-lines-v1:sha256:4828eaeba59b73d9ec406e7fd2e142c1eeeebdda25f3467574b12828651bb434:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNThmMzY0NTBhNzI0NDgxMzQyYzA2MGQxZGQ2OWE3ZGY4ODM3OTljZTg2MTBhYWJhNThlOGVjNDBhZmYyN2EwNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDliZWMxN2JmMTQxYTM1MTNiMWQ1MDdmNjYyMjY4MjkxNzg0ZTc3NTMxYWY4MzVmODEyOGJjZjc3MWY3MGIwNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWRjMTk1MWU1NzAwOGRmODY5MWQ4NDI3YjgzNmEwMTI1OTA2ZTYzZjA2NTlmMzk5MTEwMTA5MGY1NGJmMWM1NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDRmOTNiODJkN2Q3YWJmOGU1ZDMzYzI5M2FmN2QyMzA3OTc3MzBlNWUyZmEwOTJkYzU2ZmM4ODA3YzVmZWVkMSJ9"
+        }
+      ],
+      "id": "claim_e851aed125344ff69b0fc870f19e3cf1"
+    },
+    {
+      "statement": "The run options of the Dataflow test script delete and recreate the named test table.",
+      "evidence": [
+        {
+          "resource": "repo://bigtable_automation/java/dataflow/test.sh#L18-L23",
+          "version": "repo-lines-v1:sha256:b8ef54597fda7166ef93e8bc4d492b464875274a03714219bb933ff5f323c292:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjY3OWRhN2Y2MGM4OGViMGNhYTI4NTQyNjFkNTk4MmYxZDg3Njg1M2RhMWE1Mzg1OThjMTIyYTcwYTYzZDYzZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDdiN2E3MDUzODAyMDYwZWMxYmFmNDlhYzg2MTlkMmU3Njk3NDZiMDVkNmY2N2IxODJiYjhhYmI3YjM2NjdlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODJmZjdkZDMzYjJkZGMwNzJjMjI3ZTYyMGM4ZmEwNjJhNWJjZWU3ODMyOGQzYzkwMzA5ZmRjNGMxZThjOGY3MSJ9"
+        },
+        {
+          "resource": "repo://bigtable_automation/java/dataflow/test.sh#L49-L58",
+          "version": "repo-lines-v1:sha256:f4689af06a2938720ca3a30c53c35d346d2323469d74c87562da3126734beac4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk2M2JhMjBmYzYwMWMwYzEyYjljMzVmZDJkM2JlOTI3ZTljZDFlZTJmMTkxNTM0ZWExMTg5M2M5NDRlMTIyMDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYxMjEyMWNiZWFmOTBkZjhkY2FlMDhhMGJlOTlhNmQ0NDA5MzI1Y2Q1YTc2Y2M2OWJkNjQ1Y2ZlZDRiNGVmZjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRjNDhkOTkyYTQ5YmVmYTEyZDIwNjE2MDNkYjY4MzI0ZmMwZGEyZWY3YzAwNGMyZDMwYTBlNjg1MWNhZTFjNDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFjMGRmMDk3MmNkZWUwMzUwYjQ4NzIwN2NkMzc1OGQ5YzAwNzNlMDg1MWM2NjA4NzYxYWUzYjNlMWYyNWM1ZmYifQ"
+        }
+      ],
+      "id": "claim_ab28cfce4e4f44a2867d9fd119ee7677"
+    },
+    {
+      "statement": "The template build command publishes to a versioned path that the function configs point at.",
+      "evidence": [
+        {
+          "resource": "repo://bigtable_automation/java/dataflow/README.md#L113-L121",
+          "version": "repo-lines-v1:sha256:558e39eb545dd149b2741e48f689c9d0c09e4289ccc9d6ca7ee460832d78d9f4:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWQyZmRkY2RhZmMxYzdiYmE4NDMyZjEyYWRiZWQxZDA5ZTljODBhZmM1NjcxMjBhYjY2NjFjMjRmNWM2ZTJjNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTMxODhlOGRiM2QxZDM3ZjJiOGY3ODc2MjkxMzM5YTY4YzhkMjdmZDhmOGY0YTFhYzc0NmNiNzZiNjc1ZDQ3MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjZjOWY5NWM1YTE1NDdmMzJhNDkzZWI3ODk1MjNjYTEwNDBjZTI3NTkyNTQ3YzZmNjU2ODU1MzYzNWRlNGQwMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmIzZWFmZGZhMGZiNzk0YzhhMGFkYzQzZGVlNGZmZTNhMjY3NjZiNTUxMDlmMzM5MzQ0ZDUwNTFmMjZkN2U3ZCJ9"
+        },
+        {
+          "resource": "repo://gcf/base/gcp/config/base.yaml#L18-L18",
+          "version": "repo-lines-v1:sha256:4c79528c4b13768cf48757c8119de9b72929eb96a25631b3606a7cae201d278c:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGM3OTUyOGM0YjEzNzY4Y2Y0ODc1N2M4MTE5ZGU5YjcyOTI5ZWI5NmEyNTYzMWIzNjA2YTdjYWUyMDFkMjc4YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGM3OTUyOGM0YjEzNzY4Y2Y0ODc1N2M4MTE5ZGU5YjcyOTI5ZWI5NmEyNTYzMWIzNjA2YTdjYWUyMDFkMjc4YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2M4OGE5ODJhNDgxZGYwMzRiNmQwMmFiODBkYjQwNTExYWIzZWMzZmEwMzdmOWZlYjI2M2I2OTI2NThkZjA0MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzBlNzUxODZjZjkyYjg2MzQ1OTFmZTA2ODE4YzRhYmQzNmFjMzc4YTJmODg3OTI1N2YyZWE0NGVjNDk5MGYxZCJ9"
+        }
+      ],
+      "id": "claim_247a048fbacc4096991818ce316bdc2d"
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-27T00:41:04.869Z"
+  }
+}
