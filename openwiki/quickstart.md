@@ -85,6 +85,7 @@ go test ./...
 | Change cache loading, custom imports, a Dataflow parameter or Terraform | [Import automation](bigtable-import/import-automation.md) |
 | Find an environment variable, add a custom project, or build and deploy anything | [Builds and deploys](operations/builds-and-deploys.md) |
 | Check a change before review, or debug a silent failure | [Checks and traps](operations/checks-and-traps.md) |
+| See what is unfinished, or debug a failure | [Current state](current-state.md) |
 
 ## Read before you edit
 

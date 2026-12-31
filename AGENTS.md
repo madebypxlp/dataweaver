@@ -1,10 +1,32 @@
 <!-- OPENWIKI:START -->
+The source wins over this file and the wiki. If they disagree, follow the source, tell the person, and correct the page in the same pull request.
+
+After two failed attempts at the same problem, stop. Say what you tried and ask.
+
+## Where code is
+| Area | Path |
+| --- | --- |
+| Data Weaver layout and rules | `dataweaver/AGENTS.md` |
+| Data Weaver question flow | `dataweaver/apps/web/src/server/`, `dataweaver/apps/web/src/app/api/` |
+| Data Weaver canvas, store | `dataweaver/apps/web/src/components/scopes/atlas/`, `dataweaver/apps/web/src/store/` |
+| Design tokens | `dataweaver/packages/tokens/src/` |
+| Narratives | `narratives/src/` |
+| Import functions | `gcf/` |
+| Dataflow job | `bigtable_automation/java/dataflow/` |
+| Terraform | `bigtable_automation/terraform/` |
+
 ## Commands that work
 
 - `dataweaver/`: `nvm use`, `corepack enable`, `pnpm i`, `pnpm dev`. Check with `pnpm lint` and `pnpm build`. There is no test script.
 - `narratives/`: `npm install`, `npm run dev`. Check with `npm run lint` and `npm test`.
 - `gcf/`: `go test ./...`
 - No CI file checks either front end, so run the checks yourself.
+
+## Code rules
+- Data Weaver: named exports except in `src/app` and config files, no `../` imports, `interface` for object types, no `any`, no `!` assertion (`dataweaver/biome.json`).
+- Data Weaver styles: kebab-case classes, no `!important`, no ID selectors (`dataweaver/stylelint.config.mjs`).
+- Name front-end files in snake_case, except inside the Next.js `app` folder (`FRONTEND_CONVENTIONS.md`).
+- Narratives: `npm run lint` is a type check only.
 
 ## Traps
 
@@ -30,6 +52,7 @@
 - Before changing `gcf/` or `bigtable_automation/`, read `openwiki/bigtable-import/import-automation.md`.
 - Before a deploy or a new variable, read `openwiki/operations/builds-and-deploys.md`.
 - Before a review, read `openwiki/operations/checks-and-traps.md`. For anything else, start at `openwiki/quickstart.md`.
+- Read `openwiki/current-state.md` for what is unfinished, what the docs get wrong, and failures.
 
-The source wins over the wiki. If you change something a wiki page describes, correct that page in the same pull request. The wiki describes the commit in `openwiki/.last-update.json`.
+The wiki describes the commit in `openwiki/.last-update.json`.
 <!-- OPENWIKI:END -->
