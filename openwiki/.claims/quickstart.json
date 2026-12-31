@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:16bf1a95f667c6177b8f4d2018093403e4aff6426720b8f2ddd77be286b45295",
+  "pageVersion": "sha256:2958a2b6b7e0f9089d4fa367068bf579c80b523ff21c8602c9ab2351088a7cc6",
   "claims": [
     {
       "id": "claim_bb06c86a7d534f3494875624f55972b2",
@@ -59,14 +59,14 @@
       ]
     },
     {
-      "id": "claim_ab1e6584c35f4511ac313040f9db7611",
-      "statement": "CODEOWNERS assigns separate reviewers to dataweaver/ and narratives/, with the last matching pattern taking precedence.",
+      "statement": "The root README tells contributors to fork datacommonsorg/tools and branch from master.",
       "evidence": [
         {
-          "resource": "repo://CODEOWNERS#L3-L13",
-          "version": "repo-lines-v1:sha256:7655dd157cbf916285f5b00d1e6bbb32acf7e541b1228c1fb271e77ea7cd9049:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0ZmViY2U3OTI1MDQ3MjJmMjFkYTZiNmYzNThiYjIxMWFjMjY0NzUzNjRiNzQ3NGZlMmIxZDE4N2Y1ZWIyOGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhMjE1ODZiNDM1ZmMwNjNiODFlNGFkYTZmODQ3YTBjYmNjMTkwYzhjNDE4NTE1ODI4MDUyMWJhZjY5YWI1OTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImViMDhhOGU4Y2EyNTlkZWIyNDYzYjliODNjZjVjZDg1OTJlNTMyODAwYmNmNTAyY2M0OGJhMTk5MzE3MjdmZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIifQ"
+          "resource": "repo://README.md#L28-L51",
+          "version": "repo-lines-v1:sha256:89364f2421cd7aa6293eab6d560f16e28dd11c9410b36a03e5fb5b8bb959acac:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRlM2ZiNWNiYTliMjRhNzJkZTdiNzc2MDdkZDJmMDhiMGUzYzg2MmQ1YzVmNDdjYzU0ZDhmMGI5MmViNjQ4ZjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNlMzNjYjA4NGViZDllOWYxOGZkNzJlYTY5NTY1NjdkMDUzOWYyMGU4YzgxYTMwMzg0MzQ5Njg4Y2M1YmM2NmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3NzkxOGFmNjIzMzY5NjZmY2MxNzM2Y2JhOGQ2YTJkYTZlNmZjMzRkMWIxYzljNTk1N2Q4YjAxYTdhNGRlODkifQ"
         }
-      ]
+      ],
+      "id": "claim_7ba8133bfb7040d5a5b4d9f5daefd3fa"
     }
   ],
   "verification": {

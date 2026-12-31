@@ -18,4 +18,4 @@ Rules:
 - Ground every statement in source. Where the README and the code disagree, follow the code and say so.
 - Say plainly when something is not in the repository. Do not guess at hosting, traffic or client plans.
 - Name environment variables; never write their values. No credentials, licence keys, personal data, prices or contract terms.
-- Plain, short sentences. Six to nine pages in total. Do not pad.
+- Plain, short sentences. As many pages as the work needs and no more. Do not pad. Check every fact in the source.

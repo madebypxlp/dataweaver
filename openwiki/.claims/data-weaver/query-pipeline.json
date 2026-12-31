@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:9287dedc4f90248e14f3701c957ea558257a1f4785e881fd2d5a3f8293bcae30",
+  "pageVersion": "sha256:6a36aa6751f69bb75263078e55835083feb995e23c17c94042e2f08d3fce1e94",
   "claims": [
     {
       "id": "claim_500d004aafd048718883bef389398281",
@@ -67,7 +67,6 @@
       ]
     },
     {
-      "id": "claim_1295bf3011604321ae77d84e63a759cd",
       "statement": "The tool loop returns empty text when a tool call fails or the tool limit is reached, and the route then skips the place.",
       "evidence": [
         {
@@ -78,7 +77,8 @@
           "resource": "repo://dataweaver/apps/web/src/server/steps/data_discovery.ts#L153-L230",
           "version": "repo-lines-v1:sha256:a8c63e1b064b3f7f349de1b08512b54f447f8003e0fd5382c83fb4a71e8f3429:eyJzZWxlY3RlZExpbmVDb3VudCI6NzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwOTAxYjY3YWU2OWJlYTAyNTMyNDE4YjU3NmNhZmYwMGQ1N2QxYmM1MDM3MTRiYjc4N2M2ZWJmZDIyNDBiOTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgyNzJkY2MxZDE3MTEyYjlmYzg0ZGI0MGM3ZGMzYTRkOWUzZGJmY2IzNmQyYjIwNDljOTZhNDIzMTc1MTA2NTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlMTJiNjExODk0M2UzMGMwMDY4MzNlNzgxNjMwYTUzYjMyZjQxN2VmNWY5Nzk1YzNmMTJmMzMwODAyNGM1ZDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhMWQxYTYzMzkwMjI5Yzc5ODM0N2U4M2EwNDA1NDQxYzk0MDAwMzUyODRhZDE2OGMxYmY2Y2RmMWQ3MGEzNzAifQ"
         }
-      ]
+      ],
+      "id": "claim_7e1095f5863143f29b74cf3e9d206f87"
     },
     {
       "id": "claim_aa90fc8f81f247ffb300240ad4a76ed2",
@@ -151,6 +151,72 @@
           "version": "repo-lines-v1:sha256:615c67e624b67c9170b0c5b6d76399a192aa3fbe8befb825887a5314b69a8104:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0MGRmZjMzOGEyNDRlOGU4ZTJiZjU5ZjY0Mzg1NTI1YjllMzBlYzViZDU2YjE5OGI1Nzc1OWM1ZDgxYzJkZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmZWY4NmNjNDk4NjkwMGU0YzBlNmZhZWE3YThiOTgxYmQ3ZDg2ZmM1YTZmYTZjNmY5ODA1MDM4MzU2NDk2NDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdmNGYxNzEwM2FmODUyNzYxN2I2OTA4ODdkODAyYTc1Y2QyOGI2NWRiYjhhMzRlYjVlYmIzZTJlYzBiNzJlNmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
+    },
+    {
+      "statement": "If the response stream closes without a complete or error event, the browser synthesizes a complete event.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/scopes/atlas/use_streaming_query.ts#L162-L172",
+          "version": "repo-lines-v1:sha256:e540acc440e7a674139709eb97440b74cb1ac8f9f95ad6b2635523c2c20b688e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0YWVlODRhNmU3MTM0NGJmNjJkZjQ5MGM5ZGYzMzFlOWYzZGNiYmY1MjEyODVkNWEwNTU4Mzc5NmFkNzcwMzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFlNzVjYTg4OThhNTZhOTZmZDI3NjY2OGEwMjc1N2UwZmNhY2I5MWY5OTAyYjZkZThmZGY5MTYzZTRkZTQ4ZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFiNWJlOGIwYTE5OTZjOWZjODQxYjE1Njg4YjliYzk1MjU3Mzk3ZjcyNWU5Yjk3YWY3YmNhNDEzMDcyYmNiOTQifQ"
+        }
+      ],
+      "id": "claim_bc3f008108724120bb895153a4492a30"
+    },
+    {
+      "statement": "A Gemini error in the tool loop is not caught there, so the route's outer handler ends the whole question with an error event.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/steps/data_discovery.ts#L155-L160",
+          "version": "repo-lines-v1:sha256:3ce135d01938ca2d480719336fad5b61cbff50340b64ff00efda3864e93f593d:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGNiNmZjMzA5MTg0YWNiYWQ3YzM3YTIzZTQwOTVhN2NiNTQwNGExZDFlNzQwNTcyOTA1MjAxNmUyMmViNzEwMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjJkMTFjYWY0M2U5N2VmMzY5ZTZiZWVkMWEyNjhiZDA1ODM4ZjI5YjlkZDI1NGJmNjliYTY0ODg0MTQ3MjM0YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjYxYmE5N2Y2OGRjODgzMDQyMzYzZWY5ZjM5YTIzZDg4YjBkMDY0MzA3OGQ4N2VmYWJiMWRiOWExMWRmNzM3NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTFkMDkxZGFiOWFhZTJlZDI3ZTA5NzE3NzY2ZjBhYzUyNTk2NDM1MzJkY2RkMjU3MDg1NDE3YzQ2MzE1ZTkxMiJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L489-L495",
+          "version": "repo-lines-v1:sha256:60c2c1a9f85b2077537a5f61800a992739d4a1d47c109e446c69c79e2bb1d54b:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzEzNzZlZDBjNTg4MmQxYTViZTJmN2MzNTdhYzRiZTEwYWEwMTA4OTg0MGRmZWMzYmI1OTY0Yzc2YjllNTMyMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWI2MmY2MGQ4NTkwYTU3OWNmNDZmOGQ2NzM3OGM0YzU3MmI5NjJjZWNjZGI5MGM3YTVmN2I0MmI5NjA3ODJhNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmZkYTFiM2RmY2E0MWEzNDJmNzMwODY3NGZlZmNmYjIwNmI5M2RhNTkyNTc2OTRlYmZjNzJlYzU3OTkzZWUzYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDljZDMzYTQ5Y2NjYWNhZDI3ZWYxYjQxYzIyZDYyYzIyOWJjYjc0YzQ3YzI3NzQ5MmRiODM0NWNkZGRiOGEyOCJ9"
+        }
+      ],
+      "id": "claim_1d0c4734d62e4abcb80aa64bfd25ca7c"
+    },
+    {
+      "statement": "On an error event the browser marks the node as failed and removes all of its cards.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/scopes/atlas/query_provider.tsx#L245-L252",
+          "version": "repo-lines-v1:sha256:3ae8a9ce37658aeb74237e34a68e7b88e0bee5a5cc486425a915b38439e84d04:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzkwZDRlMmJhNTY0NDNmNDQ3MDhiNGQ1YjVmZGFkNGZkNDM2OGM1ZDA2YWU2NWE0ZTQyZjVkMTg1NmZjYjJlOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWI2MmY2MGQ4NTkwYTU3OWNmNDZmOGQ2NzM3OGM0YzU3MmI5NjJjZWNjZGI5MGM3YTVmN2I0MmI5NjA3ODJhNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjc2YjFiYTRjODhmYjYzN2YwYjE1NjVlNTBmZTgxY2Y4NzYzMzYwOGRhZjE1OWY5Njc4M2FjZjVjOThhZTgwMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTY0MWZiMzg0YTFmMmM5MTNhYjdiNzhkMDQ2ZWQ2MDAyM2M5MTUxYjU1MjJhNGViZmVkNWIxYTQ0MDU2MDJmYyJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/store/store.ts#L228-L251",
+          "version": "repo-lines-v1:sha256:9fd0351f0cfbdf6e59e2edac3c307c2b9585dcd11a4c2bfa13d94460639a0705:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY3OTdhMmUxNGYyZDg5OTE1Y2YxOWQxMGRhZDExNTViNGY0MzcyYjhiZTZiMmEyZTkwMTYwNjE3YmZkMmQ4YWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlNjczYWJkNDU3YTk3ZWVhMTdhNjAwNjJlYjBmYWVhNmJkZjA5NDg2OGNjNmI4ZjhjMGViZGEyZjYxZWQ0MmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRhYWZiYmE2MjY0OTg4NDYwM2JlZDAyODBlMTljYmNkNmY3YTU5M2ZlZjI2NTlmMzFhNTM3ZjM0ZmUyMDM0MGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdhNTM2MTIwZGMwYWExZTIyZDBmYzViOTYzZTc1YzVlMzBhNjc3YWFmYzVhODY4Y2NhZmIyMjE0MTM1MzBkNmYifQ"
+        }
+      ],
+      "id": "claim_8253e928e97044a993c9dcd4dfffbadb"
+    },
+    {
+      "statement": "The place ID is the model's placeDcid, with the first place from a search_indicators response as the fallback.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L357-L365",
+          "version": "repo-lines-v1:sha256:8b60d37963a1cb3709aa75034b80da37bc2116a44e42e9e37901c84cfd6cebf7:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjFiN2NlNTc4YTkzMDVhYjhmZDc5MzRlNDJlM2MxMjEyNDM0MjM5MWY2NGU4YzFhMjg4ZDgzYjJhM2E5MjE0MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODgwMDVkNTcxMDZhMzYyZWIwMDBkYWYzZGE0Njc0YzgyYjUxOGZmNWEyZTJmNjdlZThlNzU3YTMzM2MyYWY2NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2UzNDk2YWRhNTlmN2U1MDljNmUxMDAyMzE2OTJhOTllNmQ4MWMzYjgyMmUyMWZkMDMyMjA1ZTcwOWUzNDUzZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2M0N2I1ZjQwODY4YTY2MzFjYzlhYmI5ODBhOTU5OTQxNDUyMjJjMWI0NGVhNGY4MWM0Y2QzMjNjOGVjMTQ1NyJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/steps/data_discovery.ts#L196-L212",
+          "version": "repo-lines-v1:sha256:5d73c42098b766dfb3c8851aba37e3335c12b9f5d72856a9df260af7cf982f87:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliMzY5MDljOWQ2MTAxYjc4ZDc3MzE1ZDc4NGYwMDE1MzNkZmQ2NDYxYzExYzhiYzYwMjcxYmVjMjE1YzliZjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA0ZDc5ZDZkZDU5NGZmYjc0MDhiMmIzNGUwZDY3NjNiMjM2MDY0YTQ1YzJhMGVlNTkxZDI1ZTA4ZDQxNzc2N2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc3YTgwY2Y1MTIyZDc3NTViMTQ2MzI1ZDU4MDI5YzJkNTNlZDk1NGQ4ODZlMmE2NmVhMzllZWE2MmM0YzBhYTMifQ"
+        }
+      ],
+      "id": "claim_606fc62b7bf6448aa3668872f2f51d9f"
+    },
+    {
+      "statement": "The follow-up panel shows four random example prompts when the server sends no options.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/scopes/page_home/follow_up.tsx#L26-L30",
+          "version": "repo-lines-v1:sha256:296fd8e560749f90f1e108f7e42976e9592cfff6e68fda00b412ceb9fab9ae02:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjBiNzFlMDU2N2YxOTZkZmRlODExMjZmMTY5MGRiYTE5MmQ3YTAyMzU0YTk0MzNjMWE1NGEwNzdmZGMyZjg3ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2ZkZDQzNmZhZWRlNmQ5YTNhNjUzZDJiMWRjMzJkM2Q0NWFlOGE5ZTExNTM5ZTMyMWZhNDJjYTlhMGU0YzI2MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzJlZDc0N2Q4MWUxYmUyZWVhMWU1OWQ0NDUzZTRlNjRlMjQxNzZlZjRmMGE2NTIxZDQ1YWE5ZDk0NDJkNjNiYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODE3MjJhY2NlZDM5MjJlOWQ4M2MyNzNlMDMyMjc1OWFlMzk5YjI1NDYzN2EzOWM2MzU5ZGI2YmFkODQxMjlhNyJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L466-L484",
+          "version": "repo-lines-v1:sha256:734bc1b86f86c4c7e4b0e941f1179210aedad073c2e86f7990adae013fc948ff:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM0MTliMGI2Mjg4YjBhNGUzMjhlOTNiNzliYWQ5ZGIwMDlkZDRlNDViNDVjZmExZmYyNjAzY2UyOTI1ODJlNmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhMzdlM2MwOTQxZDE1NzdjMDM5OGUzYjY3ODRlZjNiM2YwMTI4OGJjZGVjOWE0YmJhMWFiZmFhNzQwYWI2ZjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwNTE4OGVjZjQ2YTJiYTYyODg5NDI5ZjA1N2JhNzk4OGNkZDE2Mjk2YjgzZWI4MmVkZThiMWNiNzljZjU4MjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNlNzY5NzM1Yjg5N2QzOWVkNjJmZGRlNjMwMDI0NzRiYTYwZGE2YzE5NGUyNDAzMDAxODY4YjgxZDg0YzAzMmQifQ"
+        }
+      ],
+      "id": "claim_8b2c3636834f433ba1d299ab7cc33a35"
     }
   ],
   "verification": {

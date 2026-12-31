@@ -7,8 +7,6 @@ verified:
   - by: openwiki/0.7.2
     at: 2026-12-27T00:41:04.869Z
 sources:
-  - id: openwiki-source-10b5acf9acd7675226d123c9
-    resource: repo://CODEOWNERS
   - id: openwiki-source-e5eef0392eb8cc4f37d3f757
     resource: repo://dataweaver/AGENTS.md
   - id: openwiki-source-28b4bbb4f3b47a66bbc66d6f
@@ -52,10 +50,9 @@ pnpm i
 pnpm dev
 ```
 
-- `pnpm i` runs the `prepare` script, which generates the design tokens. The app does not compile without them.
-- Set `GEMINI_API_KEY` and `DATA_COMMONS_API_KEY` for the server. Both clients throw if their key is missing. The folder's `.gitignore` expects them in `.env.local`.
-- `TLDRAW_LICENSE_KEY` is read by the canvas layout and passed to tldraw.
-- Next.js loads env files from the app folder, `dataweaver/apps/web`.
+- `pnpm i` runs the `prepare` script, which generates the design tokens. The app does not compile without them. After you edit the token files, run `pnpm generate:tokens`.
+- Put `GEMINI_API_KEY` and `DATA_COMMONS_API_KEY` in `dataweaver/apps/web/.env.local`, which Git ignores. Next.js loads env files from the app folder, not from `dataweaver/`. Questions fail without either key.
+- `TLDRAW_LICENSE_KEY` is passed to the canvas. All variables are in [one table](operations/builds-and-deploys.md#environment-variables).
 
 ## Run Narratives
 
@@ -80,17 +77,17 @@ go test ./...
 | Task | Page |
 | --- | --- |
 | Change how a question is parsed, searched or answered | [Query pipeline](data-weaver/query-pipeline.md) |
-| Change prompts, models or service endpoints | [Query pipeline](data-weaver/query-pipeline.md) |
-| Change canvas behaviour, history, import or export | [Canvas and state](data-weaver/canvas-and-state.md) |
+| Change prompts, or add a stream event or pipeline step | [Query pipeline](data-weaver/query-pipeline.md) |
+| Change canvas behaviour, history, saved state, import or export | [Canvas and state](data-weaver/canvas-and-state.md) |
 | Add a chart style or a card type | [Cards and charts](data-weaver/cards-and-charts.md) |
-| Change colours, breakpoints or shared UI | [UI conventions and tokens](data-weaver/ui-conventions-and-tokens.md) |
-| Change the chat, branding or metrics dashboard | [Narratives app](narratives/narratives-app.md) |
-| Change cache loading or custom imports | [Import automation](bigtable-import/import-automation.md) |
-| Build or deploy anything | [Builds and deploys](operations/builds-and-deploys.md) |
+| Add a colour, or change breakpoints or shared UI | [UI conventions and tokens](data-weaver/ui-conventions-and-tokens.md) |
+| Add a view, stream field or branding field, or change the metrics dashboard | [Narratives app](narratives/narratives-app.md) |
+| Change cache loading, custom imports, a Dataflow parameter or Terraform | [Import automation](bigtable-import/import-automation.md) |
+| Find an environment variable, add a custom project, or build and deploy anything | [Builds and deploys](operations/builds-and-deploys.md) |
 | Check a change before review, or debug a silent failure | [Checks and traps](operations/checks-and-traps.md) |
 
 ## Read before you edit
 
 - `FRONTEND_CONVENTIONS.md` at the root covers both front ends. A project folder may override it, but must say so.
 - `dataweaver/AGENTS.md` and `dataweaver/FRONTEND.md` are the local rules for Data Weaver.
-- `CODEOWNERS` gives `dataweaver/` and `narratives/` their own reviewers. The last matching line wins.
+- The root `README.md` tells contributors to fork `datacommonsorg/tools` and branch from `master`. `CONTRIBUTING.md` asks for a signed Contributor License Agreement, and for an issue before a large change. `.github/` has a pull request template.

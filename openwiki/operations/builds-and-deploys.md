@@ -1,7 +1,7 @@
 ---
 type: Operations
 title: Builds and deploys
-description: How each part is built and released according to the scripts and Cloud Build files, which variables each needs, and what the repository does not define.
+description: How each part is built and released according to the scripts and Cloud Build files, every environment variable in one table, and what the repository does not define.
 tags: [operations, deploy, cloud-run, cloud-build, cloud-functions]
 verified:
   - by: openwiki/0.7.2
@@ -37,7 +37,7 @@ Everything here comes from scripts and config files in the repository. Cloud Bui
 | Part | Build and release | Target |
 | --- | --- | --- |
 | Data Weaver | `dataweaver/cloudbuild.dataweaver.yaml` or `dataweaver/deploy.sh` | Cloud Run service `dataweaver-dev` |
-| Go tests | `cloudbuild.test.yaml` | none |
+| Go tests | `cloudbuild.test.yaml` | None |
 | Custom functions | `cloudbuild.deploy.yaml`, or `gcf/custom/gcp/deploy.sh` by hand | One Google Cloud project per config file |
 | Base functions | `gcf/base/gcp/deploy.sh` by hand | Base and branch cache functions |
 | Dataflow template | Maven and `gcloud` commands in its README | Template bucket |
@@ -47,16 +47,18 @@ Everything here comes from scripts and config files in the repository. Cloud Bui
 
 The Dockerfile has three stages. It installs from the lockfile without running scripts, generates tokens, builds, and copies the Next.js standalone output into the runtime image. The app runs as a non-root user on port 8080.
 
-Both release paths build an image tagged with a commit SHA and deploy it to the same Cloud Run service. The service refuses unauthenticated calls and sits behind Identity-Aware Proxy. It is the only Data Weaver environment in the files.
+Both release paths build an image tagged with a commit SHA and deploy it to the same Cloud Run service. The deploy flags put it behind Identity-Aware Proxy. It is the only Data Weaver environment in the files.
 
-- `cloudbuild.dataweaver.yaml` expects the repository root as its build context.
-- `deploy.sh` can run from anywhere. It builds locally first if `pnpm` is installed. It tags the image with the last commit but uploads the working folder, so uncommitted changes can ship under an old SHA. Commit first.
+- `cloudbuild.dataweaver.yaml` must be submitted from the repository root. It tags the image with `$COMMIT_SHA`, which Cloud Build fills in only for builds started by a trigger. For a release by hand use `deploy.sh`.
+- `deploy.sh` can run from anywhere. It builds locally first if `pnpm` is installed, and stops if that build fails. It tags the image with the last commit but uploads the working folder, so uncommitted changes can ship under an old SHA. Commit first.
 
-Three values come from Secret Manager: `TLDRAW_LICENSE_KEY`, `DATA_COMMONS_API_KEY` and `GEMINI_API_KEY`. The optional overrides are listed in [Query pipeline](../data-weaver/query-pipeline.md).
+Three values come from Secret Manager: `TLDRAW_LICENSE_KEY`, `DATA_COMMONS_API_KEY` and `GEMINI_API_KEY`. Neither path sets the optional variables, so the service uses the defaults unless someone set them on the service itself. The two files repeat the same deploy flags; change both.
 
 ### Prompt files in the image
 
 The server reads prompts and service defaults from `src/server/config` at run time, relative to the working folder. The image contains only the standalone and static output. `next.config.ts` does not list these files, so they reach the image only if the Next.js build traces them. After you add a prompt file or move the folder, run the built image and ask a question.
+
+The Dockerfile also does not copy `apps/web/public`. A file put there works in development but is missing from the image until you add a `COPY` line.
 
 ## Cloud Functions
 
@@ -68,23 +70,68 @@ The server reads prompts and service defaults from `src/server/config` at run ti
 ./gcf/base/gcp/deploy.sh branch
 ```
 
-The scripts need `gcloud` and `yq`. The custom script checks that its argument matches `projectID` in the config file of that name. To add a project, add a YAML file named after it.
+The scripts need `gcloud` and `yq`. They also change your default `gcloud` project, so check it before you run anything else. The custom script checks that its argument matches `projectID` in the config file of that name. To add a project, add a YAML file named `<project-id>.yaml` with the same keys as the others, run the script, and add a line to `cloudbuild.deploy.yaml` if Cloud Build should deploy it.
 
 `gcf/README.md` gives `./base/custom/deploy.sh` and `private/*.yaml`. Neither exists. Use the paths above.
 
 The functions run on the `go116` runtime and `go.mod` declares Go 1.16. The Cloud Build test step uses the `golang` image without a version, so tests can run on a different Go release from production.
 
-Settings are plain YAML values passed as environment variables:
+Every key in a config file is passed to the function as an environment variable. The next section lists the ones the code reads. The custom deploy script also reads `gcfSA`, the service account to run as. `nodesHigh` and `nodesLow` appear in some files, but nothing reads them.
 
-- Both: `projectID`, `instance`, `cluster`, `dataflowTemplate`, `tempLocation`, `maxNumWorkers`
-- Base only: `dataPath`, `controlPath`, `appProfileID`
-- Custom only: `bucket`, `controllerTriggerTopic`, `skipNamesInSvgCache`, `processCapacitor`, `isLocal`
+A function is not deployed when its Dataflow template changes, and the reverse. Release them separately.
 
-The deploy script also reads `gcfSA`, the service account.
+## Environment variables
+
+Every variable the code reads. "Error" for a function means that each event fails.
+
+| Variable | Part | What it does | When missing |
+| --- | --- | --- | --- |
+| `GEMINI_API_KEY` | Data Weaver | Key for Gemini | Every new question ends in an error |
+| `DATA_COMMONS_API_KEY` | Data Weaver | Key for the Data Commons MCP and REST calls | Every data question ends in an error |
+| `TLDRAW_LICENSE_KEY` | Data Weaver | Passed to the tldraw canvas at request time | The canvas gets no key. The effect is not visible in the code |
+| `DC_API_BASE` | Data Weaver | Data Commons REST base URL | Default in `default_services.json` |
+| `DC_MCP_ENDPOINT` | Data Weaver | Data Commons MCP endpoint | Same default file |
+| `MODEL_PARSE_QUERY` | Data Weaver | Gemini model that parses the question | Same default file |
+| `MODEL_DATA_DISCOVERY` | Data Weaver | Gemini model for the tool loop | Same default file |
+| `MODEL_COMPARISON` | Data Weaver | Gemini model for comparisons | Same default file |
+| `MODEL_SAFETY` | Data Weaver | Gemini model for the prompt check | Same default file |
+| `MODEL_IMAGE` | Data Weaver | Loaded, but no code uses it | No effect |
+| `GEMINI_API_VERSION` | Data Weaver | Gemini API version | Same default file |
+| `NODE_ENV` | Data Weaver | In production, the build removes console calls except `warn`, `error` and `info` | Set by Next.js and the Dockerfile |
+| `PORT`, `HOSTNAME` | Data Weaver image | Where the Next.js server listens | The Dockerfile sets 8080 and all interfaces |
+| `BACKEND_URL` | Narratives, development | Proxy target for the Data Commons backend | `http://localhost:8080` |
+| `AGENT_URL` | Narratives, development | Proxy target for `/agent` | `http://localhost:5001` |
+| `DISABLE_HMR` | Narratives, development | `true` turns off hot reload | Hot reload is on |
+| `projectID` | Both functions | Google Cloud project | Error |
+| `instance` | Both functions | Bigtable instance | Error |
+| `cluster` | Both functions | Checked, then not used | Error |
+| `dataflowTemplate` | Both functions | Template path. `.json` means a Flex Template | Error |
+| `tempLocation` | Both functions | Temporary folder for Flex Templates | The launch fails. Not needed for a Classic Template |
+| `maxNumWorkers` | Both functions | Dataflow worker limit. Only the base files set it | No limit is passed |
+| `dataPath` | Base function | Folder that holds the cache files | Error |
+| `controlPath` | Base function | Folder that holds the signal files | Error |
+| `appProfileID` | Base function | Bigtable app profile for writes | The job uses no named profile |
+| `bucket` | Custom function | Bucket to read and write | Error |
+| `controllerTriggerTopic` | Custom function | Pub/Sub topic for import requests | Custom imports fail, also with `isLocal` |
+| `skipNamesInSvgCache` | Custom function | `true` adds that option to the message | Option left out |
+| `processCapacitor` | Custom function | `true` adds that option to the message | Option left out |
+| `isLocal` | Custom function | `true` writes the manifest to a local file and sends no message | The real bucket and topic are used |
+
+`dataweaver/.env.example` lists only `NEXT_PUBLIC_SITE_TITLE`. No code reads it. For local work, put the Data Weaver keys in `dataweaver/apps/web/.env.local`.
 
 ## Dataflow template
 
-The version appears in `pom.xml`, in the README commands and in every config file's template path. Change them together. `test.sh` builds and runs a test template in a separate project.
+`bigtable_automation/java/dataflow/README.md` has the build commands. They publish to a path with the version in it, and every deployed function config points at that path. Building again without a new version replaces the template that all of them use.
+
+To release a change:
+
+1. Raise the version in `pom.xml`, `test.sh` and both `README.md` files under `bigtable_automation/`, including the build commands.
+2. Build and publish the new template.
+3. Change the path in the function configs: `gcf/base/gcp/config/`, `gcf/custom/gcp/config/`, `gcf/base/local/local.yaml`, `gcf/custom/local/deploy.sh`, and the default in `bigtable_automation/terraform/variables.tf`.
+4. Deploy each function.
+5. Search for the old version in `gcf/` and `bigtable_automation/` to be sure none is left. Ignore `gcf/go.sum`.
+
+`test.sh` publishes a separate test template and runs it. Every `run-` option first deletes the table you name in the test Bigtable instance, then makes it again.
 
 ## Narratives
 

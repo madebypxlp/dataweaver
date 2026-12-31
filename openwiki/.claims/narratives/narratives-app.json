@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:b368e8eaa5b8a4d375fcd5efd43915a858e8dd804497e75322755620b19e8d71",
+  "pageVersion": "sha256:21d3e414ff80c1e95703a94025cacbad0df776effc08ed033a4a8181a0b23004",
   "claims": [
     {
       "id": "claim_9541b8664eda410082db2e755973b986",
@@ -45,14 +45,18 @@
       ]
     },
     {
-      "id": "claim_127be55da4e344f9afbe120827758fff",
-      "statement": "Turn updates are written to whichever session is current when they arrive.",
+      "statement": "Turn updates go to the current session at the turn index of the original chat, and are dropped when that index does not exist there.",
       "evidence": [
         {
-          "resource": "repo://narratives/src/hooks/chat_session_context.tsx#L240-L266",
-          "version": "repo-lines-v1:sha256:0b8bd5432e52bd2180dc4d7974408b94dc99983d58aff39654252ffecabd437d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3NDIwYzU3YTdkNWEyNDBhNDYzMzE1MDNmMjU4OTFlNDU0OTZhYWY3MWU1ZjI4YzgyYTcyNzgyNmZiMmE4ZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1ZWYwMWJjMDhkYmMzYjYzZTRlNzVlYTNkMjZhNWI5NDE4OTE4NzdlMjdhZDg5MTMyOWM4NDExZDdkOGRjNGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4NWExNjFjZmNiZGQ1NzM1ODFkYTY2ZjQyOTFiMGJlYTA4MmJiMTliMWJmYzE1NTY0ZGFiNGEwZGJjZmIxOGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdiNmNjMjQ2NGMxMDFhYWFiN2U3NjBkMDY2MjY4ZmQxYTIyNTE4OWRiYzlkMzQyODhhNmI3ZjZlNWQxZWE0YTAifQ"
+          "resource": "repo://narratives/src/hooks/chat_session_context.tsx#L240-L279",
+          "version": "repo-lines-v1:sha256:27ebe9499b8e46481db19c623db45de4218d03ba7de3e2d036fc1d32aa8a1844:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3NDIwYzU3YTdkNWEyNDBhNDYzMzE1MDNmMjU4OTFlNDU0OTZhYWY3MWU1ZjI4YzgyYTcyNzgyNmZiMmE4ZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkYzUyZjA4YjM5YjA4YjAxYzhkMzA4YmY4ODBiMGJlZjAyZmQxZGZjYzlkOWFhOTNhNGQxYjVmNGQ1OGI2Y2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4NWExNjFjZmNiZGQ1NzM1ODFkYTY2ZjQyOTFiMGJlYTA4MmJiMTliMWJmYzE1NTY0ZGFiNGEwZGJjZmIxOGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllOWE3NTliMzJkMjU2NDUxM2Q4MmEwMTg2MjI4NjZlOWE3ZmYxYWEwYjM2ZWExYTliNTE1NTZjZjYzYWFmMzkifQ"
+        },
+        {
+          "resource": "repo://narratives/src/hooks/use_sse_chat.ts#L312-L319",
+          "version": "repo-lines-v1:sha256:51328e21883042cb4e20e3273807d0f83073fa9e3c1792e7df1d3124ee384e82:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTViYjA0Njc0NDg1YjRmNTczZThlYWUwZDcyOWMwNzVhYmQyZDI2NjRmZDllNDE3MjZlY2VkMDUyN2NiMmRkYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTljMTM1OTA2NjU2MzIzZDFjNWVhNDE2NTRlZTY2YWZiNTg1YWNkY2ZhZWFjYTEyMWQ1ZTMwYmYxOTNlZWRkNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzVhNzI0MmE0ZjAyNTQ2NmM4ZmZkOWU3YjJjYjM5YjFkMTgzYWUzMmFlNTYxZDQ0ZDc1MGI1ZjU3YTViODA4OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDkzMGNlNDQyNDU3NWI0Mjk3ZTc1ODIwMDc5N2MxZmMwZmQ0Yzg3OGNkMmZjY2U3MDUyOTU1MWI4MWRkMmI2NSJ9"
         }
-      ]
+      ],
+      "id": "claim_d64ff5f6efc04f3ca5261ba0f6b408cd"
     },
     {
       "id": "claim_b1312e4ded7c4b66a581406a71e23fd3",
@@ -133,6 +137,64 @@
           "version": "repo-lines-v1:sha256:c06f7ca47806ba44c8031fd0d28e34676983ade37e72fdddebc44423fc647b70:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzYzVlYWZjNDA5MmNmOGJlNDY0NmRmNDE2ZThhOWYwZmYwYWZiYmJhZTQyYmY0ZjI4ZjhjZDUwODNlNGQyZGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxMDQzYjczNTQ2M2JiNjBjMzJiYzgzYWVlODNjY2NiZWNlMTIwZjU3ZGVmYTMxM2QwZGE2Y2I4OTczNGFkYmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxNjRhMDMyZTQyZTI2MmI0YWEzYWExYjc1MGM4YTRhYzA5ODYzY2JmYTFmZjY2NTNkYmM4OGViNzk3YTU2MDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFmNTA0YTlkNDE0NzI1NTNjNjc4OGVlOTI3YzE1MzQ4OGY5NmYzNzg0MjFjNGI5MjY0ZDkwZWU0ODU5YzA2MWUifQ"
         }
       ]
+    },
+    {
+      "statement": "A turn ends only on a done or error field, a failed request or Stop; a stream that just closes leaves the status unchanged.",
+      "evidence": [
+        {
+          "resource": "repo://narratives/src/hooks/use_sse_chat.ts#L334-L369",
+          "version": "repo-lines-v1:sha256:5b5bc96ab913f77aff70f354233b1d194c0e1a62cf26bba06420bb0bd1bec6cd:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkNDYwNDA3NjA0MTYzNzIzZDI4NjlmOGRhMTFjZDM3YjQ4MjQzY2ZmNjM2M2IwYTE3ODNlODU4N2EwNjE2N2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliNjJmNjBkODU5MGE1NzljZjQ2ZjhkNjczNzhjNGM1NzJiOTYyY2VjY2RiOTBjN2E1ZjdiNDJiOTYwNzgyYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5MDk2Mjg5YmE0NTE3ZTE2OTVjYzVlNTY4OGRiMTI0ZjFlOWJlODk1NzZhYzgwN2IyYzA4ZGU0ODZiYzBlNDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI3MjYxMjYzNjQ3YWIyOGNiNWI5MTE4YmNhNzM4NzY1M2I2Y2U0NzFkMGY5ZmEyMTIxODI0MGM4MDQ4NzJmNmIifQ"
+        },
+        {
+          "resource": "repo://narratives/src/hooks/use_sse_chat.ts#L454-L460",
+          "version": "repo-lines-v1:sha256:9441771aab8426626e6dd5104b15edf426fa03cf7b2aebc9613dc4b90384bf52:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTI5NDNkOWI4MTRjZWZhMjE4YTE1Yzc4ZWUzZmE4YmE5MGIwOTA5MWFkYWZiYjcyMDJmOTA1OTA5MjMxYTBhNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjdlNTc4OGQ1ZDlkNzNkMjRhODFkYmMwYTVhNzRiZmE4MmM5YzNiM2FmOTllNTJhZjc5NmU5MGI0NjhhOGEzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWY4YjQ4Nzk5N2RlYmZlZWJhODQ0MjdkZmMzODViMzk4YWNiMzkwMjFlM2E5MDlkNjQ1ODcxNDIxMGIzMzAwYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWY2ZjAxNGFiNWUwODc2ZmVkNzRhMzJkOWYzNGQ0OTFmNGNkNGFmZDJiNDQzMWFiNWU1MWJjOTBmZDhiMmE0ZCJ9"
+        }
+      ],
+      "id": "claim_d17f32a3817b4d51a9e7c6c9628d9274"
+    },
+    {
+      "statement": "When one event has several source lists, only the first of mcp_sources, kb_sources and provenance is used.",
+      "evidence": [
+        {
+          "resource": "repo://narratives/src/hooks/use_sse_chat.ts#L438-L452",
+          "version": "repo-lines-v1:sha256:f138b43fd09ec6a061be12adbfa9f32efa5ed08362600e8c50fd65981d7becfb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYjJjYjNjNGYwMzc1MjZhZTM3MDMxMGMzZjNjYTc1MWMxMTA0MTU3NmQ1YTRhYmMzNTU2NTAwOTljMDk3NGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlZWVmZGQ1MTEzZDk5MDU2ZjFlMTlkZTFiN2Q1YmVkZTZlMGEzMDFmOWU4ZjdiZTRlYWQzZjhmOGRhODY2YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExOGFkZDM5ZDdkNDgwNmZhMTc5ZDMzMDA0NTgzNjZkYmRlYWIzNzU1NGZhNmVhMTk0ODk3YTM3YWUxNjIwMDgifQ"
+        }
+      ],
+      "id": "claim_f0bd9f7c410841dfad54d08e792cf0d0"
+    },
+    {
+      "statement": "The chart limit is applied before incomplete chart entries are filtered out.",
+      "evidence": [
+        {
+          "resource": "repo://narratives/src/components/tile_chart.tsx#L45-L56",
+          "version": "repo-lines-v1:sha256:47908f570b930e4296499f1a91386712a4cc41c0b37a856981913eafba945552:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiZmIwOWZiYTY2Y2EzYWE1NTViYzM3OTRkMWEyMjNhMDU5ZWVlZTZiOTY4MjRlY2IzNDE2OWNjMjA0Yjc4NGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxMDQzYjczNTQ2M2JiNjBjMzJiYzgzYWVlODNjY2NiZWNlMTIwZjU3ZGVmYTMxM2QwZGE2Y2I4OTczNGFkYmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJkMDIxNGZlZjM5YmM0ZTM5NmM3OTk3ZjJkOTgxMjA1YTY5NTFjYzI3ZGFhZWYyZWM0NTI0OTJkMTI3MWZmZGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFmNTA0YTlkNDE0NzI1NTNjNjc4OGVlOTI3YzE1MzQ4OGY5NmYzNzg0MjFjNGI5MjY0ZDkwZWU0ODU5YzA2MWUifQ"
+        }
+      ],
+      "id": "claim_ab6fac9aec1949bdbc079c09a444f347"
+    },
+    {
+      "statement": "DISABLE_HMR is read from process.env, while BACKEND_URL and AGENT_URL are loaded through Vite's env files.",
+      "evidence": [
+        {
+          "resource": "repo://narratives/vite.config.ts#L11-L20",
+          "version": "repo-lines-v1:sha256:2ce8bffd3bcf2b5fcd2b62de43e9a056b3ecfff7cdc7fc4f5e25b0bb205f2873:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5YWUxODU5ZWU0NjkwNzU5MTZlOWNkNmEwZDk0NzJmNzVjOTk1NDRjZWVkMTQ4Y2IxZGJjNDYzODQ1N2I5Y2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyYTJjYjI1YTEyMmI0NDIyMWE2MjM0ZWM2NjBhN2I1ZmI3ZjliZGU3YjNiOWUyYjNjNTU5YTBkOTZmYWM3MzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ0OWE5ZWJhNThlZTRkZGUyZThhMzY2Y2NlN2MxYWQ4YmQwM2U0YjY3NTJlZDQzMGJmOWU1YjIyOTFiZjdiYjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBmMzRiZWI2ZmU2MTliMmI0NTk2YTI1ZDZjOGQyZDUzNDAyYzAwOWM3MmY1MTA5NTE3YTU5MTU2NGMyN2FjNjEifQ"
+        },
+        {
+          "resource": "repo://narratives/vite.config.ts#L39-L41",
+          "version": "repo-lines-v1:sha256:7b08c002bafd60021dd01f39d4c858287c9bb39f34a138661620020e6d4b1da2:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzAyYjJlOTU0YmYwZGQ5OTU5MjFkZGI0MGJiNmQ2NjUyMmQyMzk1MWFjMTBjYzc5NjVmZmI2ZGU0YmFjYmMzMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWNjNTQxYThhNGRiM2FhMTA0OGU4NzNhMjExYTEwMGJkNDczYjk5NjBjMWU5ZmY2YTVmNzU4NWQxYjEzNWQ2NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTdjMTdlMTIwZWNiODQ4NDEyNDE5MWI1NWYzMTBhMzdhNmJjNjAxOGM4MDBjYTRjMzMxNGI1OGFlZjQ3NmUxNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDcwNTRlOTc1YThiNDUzNmRlZjAzMTY5MWU3ODA1ODVhNGRhMjQ4NjI4NTJhZTRjYzMwYmFmZDI2YjJjZDRiYyJ9"
+        }
+      ],
+      "id": "claim_5f2cd325fe384886bdaefeab1ee7493d"
+    },
+    {
+      "statement": "A branding field is available to the app only if mapRawToBranding copies it.",
+      "evidence": [
+        {
+          "resource": "repo://narratives/src/hooks/use_branding.ts#L100-L142",
+          "version": "repo-lines-v1:sha256:1c7f24aeebb1bcac12698d5dc757ab114ee166e922a73d5f32d4758ca664404c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc0OWYzMmNhOTRjZTcwOTZjY2M4YjA5MmE3Y2U1N2FlN2E2NWY5ZWM5YWMwODdjNGVlYTg4MGQyYzhjNDZkNGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYzMjJkNTVmMGJjOWU2MjZlM2U0ZTg0MjhlOWIzOTA4Y2RhYzAyYjgxOTg5MTNlYmVlNjRkOGQxNDMxMzhkNTcifQ"
+        }
+      ],
+      "id": "claim_94ddc381c46a4233a8c6349d3c1a6040"
     }
   ],
   "verification": {

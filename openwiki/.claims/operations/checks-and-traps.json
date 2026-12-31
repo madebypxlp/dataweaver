@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:428aa6bb2fec6e5754528cee151482fba6e6c0896fa8f3f107d3b41d4fcc963f",
+  "pageVersion": "sha256:185b6c646ac34529673a4dfebf4e04a3d862b127467e64724325103213da2a7d",
   "claims": [
     {
       "id": "claim_0e6faf868e994a2ab17b6313320bf02a",
@@ -51,16 +51,6 @@
         {
           "resource": "repo://gcf/custom.go#L70-L76",
           "version": "repo-lines-v1:sha256:cf3f71367875326aa94f86e5f72f3939843b9b355cba6659ebc611f4db716ccd:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWQ1ODEzMDFmYzZmMGZjODlmZmU3MzlhNzk3MTg2ODYzNmQyYjVmZTMzMzJiYzg3ZmM4MWVmZDk4NzE2ZjE2YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjRlZmM0OTQxOGQyNmRjZjEyOWIyMmE2YWEyMTEwOGNlZWMzNzY3N2EzMmQwOGU5ZDVmZWUzNWRkYTY2YmI5ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmUzMTQyZWI2YjFhMzJkZGM3MzAyMzk3NjlmM2U2NDdhMmNmZTJmNGIzY2Y1OWZkZjI0MGNjZDYwNjZkNDNlZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDdiOTA4NjQ4ODE4ZTViM2QxOTM0MzZlZTdiMjViMDMwMjczZjc4ZDBiM2M5ZTI1NmM5YjFjZjFhY2VkM2M1YSJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_6ae4660c91424c48b44d096daabd0136",
-      "statement": "The custom function slices the object path before checking the file name, so an object less than two folders deep causes a panic.",
-      "evidence": [
-        {
-          "resource": "repo://gcf/custom.go#L56-L66",
-          "version": "repo-lines-v1:sha256:73a335e1a0a6532c67c5f8077915eed1009689b3d0918afd583a87b47d259c83:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkNDA3NDEzNWQ4ZGMzMzg2ODkzMDI2MWNkNWQ0M2ZlYmM5ODUwMDFlM2VlODBlZjMyNDM2YjA3NTY1YmY4NzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3YWE3MzYxZWI5NzM5OGY4NGY0Yjk0NmU2ZTJkZmZhNDQ3M2JkNmQ4MjgyYWRlNTFmYTJmMjNlNDk0YTc0NWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBmMzUxODZhM2E3MjIzYzk2YTUxMTUzMjI3YjJkZGIzYTVkMGYxNGY0YmUxMTJmOGNlYTcyZmE2N2M2NzVlMWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZlMzE0MmViNmIxYTMyZGRjNzMwMjM5NzY5ZjNlNjQ3YTJjZmUyZjRiM2NmNTlmZGYyNDBjY2Q2MDY2ZDQzZWUifQ"
         }
       ]
     },

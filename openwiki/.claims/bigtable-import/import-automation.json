@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:98721e03ae2cc0ccca53eb8fadf3afba08669899bcca17ec2e0d3ceb8e3e4bc7",
+  "pageVersion": "sha256:6c273141d6460c36085e3a1627f213da94714615b169be79e84a08791d7587f1",
   "claims": [
     {
       "id": "claim_e70a4bda7529400d914ef9e165a65f15",
@@ -67,14 +67,14 @@
       ]
     },
     {
-      "id": "claim_3b360626bbbb46c9ba620d126100f451",
-      "statement": "A table folder may hold one TMCF with CSV files or MCF files, but not both, and more than five shards collapse to a wildcard.",
+      "statement": "A complete TMCF and CSV set together with MCF files in one table folder is an error, and more than five shards collapse to a wildcard.",
       "evidence": [
         {
-          "resource": "repo://gcf/custom/layout.go#L112-L162",
-          "version": "repo-lines-v1:sha256:ac653388cd5942eaa0e5159e2c70d4f39579f8ae691393036e38e7a8c9775359:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2ZjU4ZTUyN2FjYzI2MTQ3ZGY3YzI1MWFjYWE1ZDhlNDE0NWRiNDM5ZWQwZGIxMzY3MWJlOWYyNzcxNjlmMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2RhODJkYTYwNjIzOGUwNWU2MjM5OTU2OWM1ZWUwMzk5MzQxOTY0OGFlNWQ0M2EyYmY4Y2Q2MzQ3ZjgyNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNmExNDMzZGQzOGFjNjAzNjI5MmFkNWQ0ZjhiYzViZDFkOGQ4OTYyNGYzNzA1NWY0MzgwNmEyOTA2MTA4ZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExMjQ0NzE4ZWQ0Njc2OWRiNTkxYjVjOWYzOTEwNjcwZTAyYzMzYmIzMzdmOGVjNmM1ZjQ4MDkwYWNiODdkMWIifQ"
+          "resource": "repo://gcf/custom/layout.go#L133-L162",
+          "version": "repo-lines-v1:sha256:f06d5d86af29da7a67a9bfec450d849ff3b90c9e5ab8e957b299d635e6959e54:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzNDlhMzUxYmM1MDdhZGQzMzFlOTdjMTZkNTAyNmY2ZjZiY2FjZmIzN2Y3YWExNGM1NWUzZWE0ZjE1MGY0NzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2RhODJkYTYwNjIzOGUwNWU2MjM5OTU2OWM1ZWUwMzk5MzQxOTY0OGFlNWQ0M2EyYmY4Y2Q2MzQ3ZjgyNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2M2ZjNmNjMjZiNTZjZDU2ZDQyYjUxZmE3ODg5NmIwOTYwMjExNzQ0YjE1YzMyZTMxYmE4NjFlYzMyNDVlZjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExMjQ0NzE4ZWQ0Njc2OWRiNTkxYjVjOWYzOTEwNjcwZTAyYzMzYmIzMzdmOGVjNmM1ZjQ4MDkwYWNiODdkMWIifQ"
         }
-      ]
+      ],
+      "id": "claim_6d554341aea4432fa16f3c1ebc2a5523"
     },
     {
       "id": "claim_200f760e6ac14279a9c6ac0dca51d317",
@@ -145,6 +145,74 @@
           "version": "repo-lines-v1:sha256:5d66776530c9cc79917a36fd040c4b21b12028dc86a024e25094f9340f41aaa1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3N2YzOWRjMzIxM2RkYzIzMWM0OTU3NjQyZTc1YTY1YmNkMTRkNzZjNTVmZWU1YTZlYjFhMzE4OGQ3MzhkNWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhZjBlNmVlNjRhMjAxMTI4YmJlYWM1ZWFhYTc1ZDk2YWZjZTIxZmI4MmRlNGMwNjA4NWVjNGJlNzRkZmQxMjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM2MDI1OGM0NzI4MTk5ZjdmNTZjOTlkYWRlMjhhY2UwNDc0MTkwOGY4ZTkxNDYyM2NhNGEyMTY3ZjUyN2RhNWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
+    },
+    {
+      "statement": "If column family creation fails, the new table is not deleted.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/lib/common.go#L110-L130",
+          "version": "repo-lines-v1:sha256:7553eb56c275ee20f89e8056f87c9d7bacdc2ee7b8149150a4ac5f40ee4449d6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0Yjg1MWQ3ODYwZWUwMTdiZDRmZDFjZTVkMTgyMTFhYWFkNzAxYzliYTYyOTliOWU4N2UwY2QzNjRiMjIwMGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkYTFkNzkxNDgwOWUzNDk5ZDQ1NzNlOGJmZTU4MjZhZTA4MmVhMmUyYTE0ZGI3Y2MxNDE3MjU3N2M2YTczNWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc4ZWM4MzgwYmFlZDAzOGY1NjMwOWY4OTI5NjdkY2JkNWQzOWE4OThlNmZkNDNlNWVmZWM0ZWViNzNkNTMxMjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJjYjA4NTViY2RiZThlZmM4YWU0OTE4OGJiMzAxNjA0OTY3MzI5YTk1MmY3ZTQ1NjM1Mzc2NjRjNTY2N2RmYTAifQ"
+        },
+        {
+          "resource": "repo://gcf/custom.go#L77-L79",
+          "version": "repo-lines-v1:sha256:47b908648818e5b3d193436ee7b25b030273f78d0b3c9e256c9b1cf1aced3c5a:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWU3NzFkMTIxMmQ5Y2UyODRkZTY5MDkyZDNiYWUwMTg1ZDFiMzViN2Y0NjI0MzU2N2JmMDdlMTUyMmExOWNlNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjRlZmM0OTQxOGQyNmRjZjEyOWIyMmE2YWEyMTEwOGNlZWMzNzY3N2EzMmQwOGU5ZDVmZWUzNWRkYTY2YmI5ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmM5NmZlZDAyM2YxMjM0OGViZTYwZjMyMzc4M2FkOTRkYzg3MzUyZjYwMjgxNTAyODU3MThiNWQ3NjRmZjUzOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmZhMmNiZjMzYTlkZGM1MDg0MTQ4MzgzODZiZWIzMWEyMWQyNjBkODg5ZDI3NzU4Y2FmMzZmY2VlYmQ0MTIxMiJ9"
+        }
+      ],
+      "id": "claim_15a7997330494458b05ea60803b18766"
+    },
+    {
+      "statement": "When an import has several MCF table folders, each overwrites the previous one, so only the last by name is kept.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/custom/manifest.go#L201-L228",
+          "version": "repo-lines-v1:sha256:137932dc5bccee745364b9b1084b59e5a87e004fc0678624f0269c91e97cbfe6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmZmY3OTRkMTRiNjA4NDcyNmUzMzkwMjc4YzRjZDc5N2Y4NDcxMTUwOTAzYjlmZWI1ZGI0YmUzMjMyMzYxNzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY0ZWZjNDk0MThkMjZkY2YxMjliMjJhNmFhMjExMDhjZWVjMzc2NzdhMzJkMDhlOWQ1ZmVlMzVkZGE2NmJiOWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNhZWUxYzBkYjc2MzkxNzU1YjBiYmFiNWNkMDkwM2MwNmYwY2U4OWZlMTgwODEyOWJmOTlkMGNjNWMyNWVjNTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEyYjZlY2I4ZDlkYzc0MjQxZjFhNTU1YjYzOWVlYTgzMmU1OGRlMDg4MzgwZGU3ZmNhMzA4YzUzOGVlY2YyODgifQ"
+        }
+      ],
+      "id": "claim_4dea8ba66f3642cc82d703ae861c3001"
+    },
+    {
+      "statement": "Data files are listed by the prefix root/data without a trailing slash.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/custom/reader.go#L40-L44",
+          "version": "repo-lines-v1:sha256:0cb707fc48bc8a275b4e96e1e441dbefa46d99d5847e1707a64dfad4a361ac1b:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDBiMGJmMzkwZWY3YWJkMzA5MjcxNWMwZmUwYzQ2MDFhMDA5OWUyMzIxMWM3N2ZjN2YyOGM0Mjg2ZmI1ZTgxNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2ZhYzE4YTNiNTQ5ODY5MDRjMjc3OGE0MGNmNWRlYzRmZWJjNTYyY2U1ZGE5OGU1NjcyYzFlYzY3NjlhYjYxOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzc1MGUwYjA1OTZiMmJhNjJmMTIxMzM0MWU1M2VjYWQ2MjNkOTE0ZDNhODYyZTEyOTljMDcxZGJjMjhlNDI2MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTZkNzMzNjQxNGEwNTAzYzMzNzFkMDcwMjZhNjczNzQ4Njg3ZWQ5MDFlNjE2YTY5NTlhZDAxZWYxNGU2YWU1OCJ9"
+        }
+      ],
+      "id": "claim_cf75de1158a34600a316c808dd22daa1"
+    },
+    {
+      "statement": "An error in the custom trigger flow ends the process with log.Fatalf.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/custom.go#L101-L107",
+          "version": "repo-lines-v1:sha256:1b7e2f2b6b6ea2be85763dab6b73c17a6e06d948d1e45f38787026a139a63645:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTc4MjQ5Zjk2MTRlZDVhYmM2NzY1NDZhN2RjYThiMTdmNDA4Y2JiODk5ODhjY2ViYmZjOTY4ODNmNDgzMTI4ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjRlZmM0OTQxOGQyNmRjZjEyOWIyMmE2YWEyMTEwOGNlZWMzNzY3N2EzMmQwOGU5ZDVmZWUzNWRkYTY2YmI5ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjJhMDNmMjhhNDU2NTI2ZmNkOTQ5ZWJjZDYwOTA0N2I2OGQwZTg0OTYzMjc1MjNiZDU3NTBhOWE2YTk4ZWFlZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2Q5ZDFmNjc4NWIxNTY0YTQwMmEzMTM0YTk5NWJkYWJhYjVjZjI0OTFjMTI4YTQ3MDMwNzU1NWE1MzA4NWQ4NyJ9"
+        }
+      ],
+      "id": "claim_ab57055baf7845e6b5d03a3d1c6185fd"
+    },
+    {
+      "statement": "A new Dataflow parameter must be passed in both launch functions.",
+      "evidence": [
+        {
+          "resource": "repo://gcf/lib/dataflow_launcher.go#L118-L131",
+          "version": "repo-lines-v1:sha256:b9d972d338b09e1be5e741284cc46887996ceae923fca175b9e197219f259e23:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzMmEwNjU3Y2U5OGEzNTViYjliNzI4YjE5ZmY1YTQ1MDhlZjY2OGIwZDZjYTQxNTAxZTM5YmQzZWQxMGFhMGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2RhODJkYTYwNjIzOGUwNWU2MjM5OTU2OWM1ZWUwMzk5MzQxOTY0OGFlNWQ0M2EyYmY4Y2Q2MzQ3ZjgyNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBmMzZiNmY1ZWZjMmY1OWNlNjg5YjU4Nzg3YTYxODc2OGQ4OWFmMzAyNzhhMjEyYWM4ZWNiOWY0YjU1NTEzMDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY5MGIwMWE3ZTQwM2RmMGFhY2JjYzMwM2VjYTgwNzM0NGY1YjgwOWE4OTExNjhlNmQyMjAyOGMxMzEyNTQ3MzYifQ"
+        },
+        {
+          "resource": "repo://gcf/lib/dataflow_launcher.go#L169-L181",
+          "version": "repo-lines-v1:sha256:33afa9d47bb8e8dc02220d05ed9236791ad0766847115789fea099129cd5f1fb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MzNjY2VkNzRlY2U4Yzc1MDRlMTc2MzkzZGU3ODlhOGRhZDY2OThlY2E5YTg3MzBjMDAwYTQzYjRiYWQzNTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2RhODJkYTYwNjIzOGUwNWU2MjM5OTU2OWM1ZWUwMzk5MzQxOTY0OGFlNWQ0M2EyYmY4Y2Q2MzQ3ZjgyNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE3MzQyYWM4NmU2ZTE2MjUyNjI4OWJmNDUzNjc3NmE3ZmVhMjRiMWMwYjAyY2FkOTNhNTMzMmM5NmNjNmJiYjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVmNWUwYjU1ZWJiN2E0NmMxMDhjYWNjOTA5M2E3YTRlZmIzOTY2MzY4NWFiNDU1YTk2ZThkMDc4NjI2YTQzZmMifQ"
+        }
+      ],
+      "id": "claim_d6fc5fe5584b4974af11e4063b3d0d04"
+    },
+    {
+      "statement": "A row that does not split into two parts is logged and its exception is thrown again, not skipped.",
+      "evidence": [
+        {
+          "resource": "repo://bigtable_automation/java/dataflow/src/main/java/org/datacommons/dataflow/CsvImport.java#L58-L83",
+          "version": "repo-lines-v1:sha256:d450d1bee22b20c3ceb4a9a9133beb1153c9387a1d5466aefb8721ef9ba85594:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5YTdlNjUwNDc0YWVmNGU5Zjg1MDI0MGY5MzgzMzkwNzNiMWRjOTQxNTg2OTI0NmM5YWM5NmQ3ODdkZDY0ZDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliNjJmNjBkODU5MGE1NzljZjQ2ZjhkNjczNzhjNGM1NzJiOTYyY2VjY2RiOTBjN2E1ZjdiNDJiOTYwNzgyYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkNzVjYjg1MzFiMTNlM2M1NDUwNDY4NDE3ZWVmYmRhNjkzNTE4ZGRhNWIyZWU4OWNjMDBmOWIwNDdmY2UwZDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxZTM3MjVkYTAwMmI0NmVkOGI0ZGU4ODAwM2FkOTcxMGRjYWYxOGQ1N2M0NzAxZGMzYmVmZjBiMmM1Y2IxM2YifQ"
+        }
+      ],
+      "id": "claim_cef2333755ad48b382fc2dccb62e649a"
     }
   ],
   "verification": {

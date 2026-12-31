@@ -41,11 +41,11 @@ Components live in `dataweaver/apps/web/src/components/`:
 - `scopes/`: one view or feature, such as `page_home` and `atlas`.
 - `foundations/`: app-wide providers, such as motion and toasts.
 
-AGENTS.md says elements hold no feature logic. The cards are an exception: they import the store, the query actions and the Atlas config. You cannot use them outside the canvas.
+AGENTS.md says elements hold no feature logic. The text and chart cards are an exception: they import the store and Atlas modules. You cannot use them outside the canvas.
 
 ## Design tokens
 
-Edit the JSON in `dataweaver/packages/tokens/src/`, then run `pnpm generate:tokens`. The output goes to `dist/`, which Git ignores. Never edit it.
+Edit the JSON in `dataweaver/packages/tokens/src/`, then run `pnpm generate:tokens`. The output goes to `dist/`, which Git ignores. Never edit it. `pnpm dev` and `pnpm build` do not generate tokens. Only `pnpm i` and the command above do, so run it after you edit the JSON or pull a change to it.
 
 | Source | Output | Used as |
 | --- | --- | --- |
@@ -59,8 +59,9 @@ CSS keeps aliases as `var()` references. TypeScript gets fixed values at build t
 
 ## Styles
 
-- Each component has a `.module.scss` file beside it. The root class is `.container`.
+- A component with its own styles has a `.module.scss` file beside it. The root class is `.container`.
 - `next.config.ts` adds `~/styles/includes` to every Sass module. Do not import it again.
+- Pass `tablet`, `laptop` or `desktop` to `breakpoint`. Any other name drops the styles without an error.
 - Use the `hover`, `breakpoint`, `prefers-motion` and `screen-reader-only` helpers in place of raw media queries.
 - Set variants with `data-*` attributes, not extra classes.
 - Use `m.*` from `motion/react`. The provider runs in strict mode, which does not allow `motion.*`.
@@ -77,10 +78,17 @@ CSS keeps aliases as `var()` references. TypeScript gets fixed values at build t
 
 `pnpm fix` applies Biome's unsafe fixes too. Read the diff afterwards.
 
+## Add or change a colour
+
+1. Edit `packages/tokens/src/colors.json`. Give a component its own token that points at a shared one, such as `"card-new": "$accent"`.
+2. Run `pnpm generate:tokens` from `dataweaver/`.
+3. Use `rgb(var(--color-card-new))` in SCSS. In TypeScript use `COLORS['card-new']`, also inside `rgb()`.
+4. Run `pnpm lint` and `pnpm build`, then look at the page. TypeScript does not check a CSS variable name.
+
 ## Where the documents are out of date
 
 - `dataweaver/README.md` says the generator writes `tokens.css`. It writes `colors.css`.
-- `FRONTEND.md` says the typography mixins are not part of the injected includes. `styles/includes.scss` forwards them, so they are.
+- `FRONTEND.md` says the typography mixins are in `~/styles/typography.module.scss` and need their own `@use`. They are in `styles/includes/_typography.module.scss`, and `styles/includes.scss` forwards them, so they are injected already.
 - The root conventions ask for `pnpm test`. The Data Weaver workspace has no test script. See [Checks and traps](../operations/checks-and-traps.md).
 
 See [Cards and charts](cards-and-charts.md) for the main components.

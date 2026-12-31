@@ -47,6 +47,8 @@ The tldraw shape knows only two variants, `text` and `chart`. A `table` card is 
 
 A question about one place gives a table, a notes card and a chart of the first variable, if that variable has data. A question about several places gives one table per place, one comparison note, and one chart per variable in the comparison.
 
+If a question names several places but only one returns data, the canvas shows that place's table and nothing else. The per-place notes and chart are left out because the question had several places, and the comparison needs at least two results.
+
 ## How a card is built
 
 1. `scopes/atlas/sync_store.ts` turns a query result into card content.
@@ -80,18 +82,20 @@ The chosen style is written to both the store and the shape. The chosen source i
 
 1. Add the name to `ChartStyle` in `server/types.ts`.
 2. Add it to the `chartStyle` validator in `scopes/atlas/shapes/card.tsx`.
-3. Write the component next to `data_chart_line.tsx` and add its branch in `chart.tsx`.
+3. Write the component next to `data_chart_line.tsx`. Add its branch in `chart.tsx` before the last `else`, which draws a line chart for any style it does not know.
 4. Add it to `CHART_STYLE_OPTIONS` in `menu_chart_options.tsx`.
-5. Add it to `VALID_CHART_STYLES` in `server/steps/parse_query.ts`, and describe it in `server/config/skills/parse_query.md`. Without this step, typed requests for the style do not work.
+5. Add it to `VALID_CHART_STYLES` in `server/steps/parse_query.ts`, and to the supported list in `server/config/skills/parse_query.md`. Rule 3 under the chart style rules tells the model to refuse any style except the three it names, so change that rule and its options too. Without this step, typed requests for the style do not work.
+6. Run `pnpm lint` and `pnpm build`. Then pick the style from the menu, ask for it in words, and export and import the canvas.
 
 ## Add a card type
 
 1. Add the type to `CardType` in `server/types.ts`.
 2. Add a content interface to `AtlasContent` in `helpers.ts`, and handle it in `contentToShape`.
 3. Give it a default size in `config.ts`.
-4. Derive its content in `sync_store.ts`.
+4. Derive its content in the `deriveContentForCard` switch in `sync_store.ts`. If this returns null, no card appears and nothing is logged.
 5. Add the variant to the validators and to `#renderCard` in `shapes/card.tsx`.
 6. Add the component to `elements/card/index.ts`.
-7. Register the card in the stream handler in `query_provider.tsx`.
+7. Register the card in the stream handler in `query_provider.tsx`, after the data it needs is on the node.
+8. Run `pnpm lint` and `pnpm build`, then follow the manual check in [Checks and traps](../operations/checks-and-traps.md).
 
 See [Canvas and state](canvas-and-state.md) for the registry and [UI conventions and tokens](ui-conventions-and-tokens.md) for styling rules.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:ebdb821129bed8dc9ab90a7f368100344fa79b5707a8a6bee58cb61778444f95",
+  "pageVersion": "sha256:ce62914760116c49b9485749f8560cfed67871b397b0441892b93b6f1dc277d8",
   "claims": [
     {
       "id": "claim_b632f58f856644f4b644d648e5bcc3fe",
@@ -109,6 +109,40 @@
           "version": "repo-lines-v1:sha256:f93798c96f3c0f555d0cb3ed640c312cef1b50da298064d0c7286531ea93014d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiZWY5NDEzYjQ2NWNiYzkzODhkOTllYTM4MzcxNDU0MTE4Y2I0OWYxMTk3OWQ2OTIwNzM1OGI0ZWEyMzkyN2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyYTJjYjI1YTEyMmI0NDIyMWE2MjM0ZWM2NjBhN2I1ZmI3ZjliZGU3YjNiOWUyYjNjNTU5YTBkOTZmYWM3MzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiZGE1N2Y3YjY0YWE5MzhkYjliYzhkZDhlNmU1MTkxZWQzNTY5ODhmNmY4OTdmZDU1MWEwNzkxMTI5YmRhN2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEifQ"
         }
       ]
+    },
+    {
+      "statement": "A question that names several places never registers per-place notes or a chart, and a comparison needs more than one result.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/scopes/atlas/query_provider.tsx#L116-L144",
+          "version": "repo-lines-v1:sha256:a63be0f36442d0fb0808ccbf72cc0ea3c62e642f411dac83d7a422d6c9ca0b2e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxMjdkMmVjNDU4YWVjZjdkMWE3OTYwOGU3YWRkY2Y3MTkxOGRmMDM0YWMxN2Q4N2JkMDllM2M0OTUyMzE0ZmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc2ODRmYWRjNmFkMDBmZDlhYjE5MjYxNGVkZmYxOThmNTdlMTJmNWRhYjIyYWIyM2NkMWUzMDY0YTY2OTMxOTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5Mzk3YzUyMjg5NjU0NWJiYTg3ZTcxNGY2MjExNTFjMmQ3M2I0ZGY3NDU1ZjNiODA5OTczOWFiZGY0N2Y1YzIifQ"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/app/api/query/route.ts#L401-L417",
+          "version": "repo-lines-v1:sha256:00d95d34c92f680c8f12e619d47a8608f10e0ad100de8126a59fa8048f36b41a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmMmRkYWI3YTYxYjYxMWQ1N2ZmOGY5Yjc1MjZhOWQzMjc3ZGMzZjY1ZDNlMDgxNTgxMTNiYWQ5Nzg0NGQzN2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiOWM0YzQ4ODg5ZWVkMGMzOTNmNzFjMDIyZGJlNWRkZGVhNmZhN2IyNjcxYjlmZWNiYjk1OTIwNzJkZTEyZjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcwMWJjZDJmZTY3OTFkZjVjY2Q5MzdlNjY4NWJjNjZlMTVhNDk4NDA4ZDg1ZGNjYTZiMzBmZTRjMWU0ZTgxOTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUwOTJkNmYwNmQ3ODIzNWI0NmZkY2FhYjliM2E0YTZjNDFiOGI5OTYzODVhNzFhOWFiMjE0OGMyZmUxZDg3ZjcifQ"
+        }
+      ],
+      "id": "claim_3d98c4a76e2e4779b04c222799d8cd47"
+    },
+    {
+      "statement": "The chart component draws a line chart for any style that is not a vertical or horizontal bar.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/elements/card/chart/chart.tsx#L256-L263",
+          "version": "repo-lines-v1:sha256:814b70f1b99881e5c76fcc1a141e4a8e60014e27a13c200bc0f79aa9cc35cb70:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjlhOGI5MDRkYTgyNmE3YWE2Y2NiNzNhNmVlMDIwOTliYjJhOTNjY2U0NGQ0YjlhNGE3ZWVjY2YwODRlYzVhMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjAzNmMyYzEwYjFhNWI1MTE0MjliZDE2ZWU4YjA3ZjExYmFhOTU1NTk3ZmE0MDg2YTA0ZGY5ZDVlOWM5MDQ5YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzdkNzI5OTdmNjMyNWI2YmNjZjM1NWMxMjIyN2ZkYWJjNWE5NDE5MzRhMTM1MGE3M2ZjMzdlOGIxNmRlYzM0YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGU1NDMxMTIxNTUwYzYwZjAyMjY5ZjIyZDJjNTVjZjQxY2M5MzlmNzFlNTQ2ODA4YTdkNzkyNjYzNDQzNzNjMSJ9"
+        }
+      ],
+      "id": "claim_29a6e996d1774abe9d1a1a5d5b435629"
+    },
+    {
+      "statement": "The parser prompt tells the model to refuse chart types other than the three supported styles.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/server/config/skills/parse_query.md#L26-L32",
+          "version": "repo-lines-v1:sha256:ce5a489cbf8397c11f1b3014763cea26e99c76350852f4b2d2301fe72484fbcb:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTIwYzIxNjRmNmFmYjk3ODNhYzdjNzI0OWMwZjgzYzRhMmM0ZGVjOTA5NTQxM2Y2MWZiNDgwZjRjM2VmOGY0YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWY4YzE2NzlkNjVkYTM1OTQzM2MzNWM2NTkwOTk1OTgwNmUwOTc1ZmIyNGFmZTY5NmU2MjdiMjliYzNiMTE0YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjY1ZDQyYzVkZGRlZWRmOGZhMjI1MmNhY2Q4YzYyZGQzYjYxYjQ2NzA2M2ZlNmNmNTZmMTEwNjEyMzc5NTNmOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTAzNGNhOWE4ZDdlMjY2MjE3MmJhZmY0NjdiNzNjZGI0ZGM3MjQ0NjkzMTc2MTEzNGM1NDJkNDM1MzBiNmI2OCJ9"
+        }
+      ],
+      "id": "claim_c05dc9f836744037a85361552791575f"
     }
   ],
   "verification": {

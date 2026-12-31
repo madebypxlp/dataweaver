@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:24dc3c319c1186572a01b29060d2ca597a82905b029e29a1b2eacd685d117a63",
+  "pageVersion": "sha256:b10b6dccb51064695479fe26b983e828802512f516fa73c2db46941e5320f54f",
   "claims": [
     {
       "id": "claim_453c96f3247e4391a4e56de0cdb183d6",
@@ -133,6 +133,82 @@
           "version": "repo-lines-v1:sha256:6be405e79f2fd6da31f46110bda04ad687b38c610f0c7c98ae747458f614b1b1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1ZGUyYzg3ZGU2NmEyMGE2NTMzM2RjNWFjOTg5N2FkZjk4YWNmY2Q4M2Q1ODEzMjA3NzdjN2Y0OWUwODJhMmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3ZjU5M2NjN2U1YmJkZDYwODQ3YzcxZTY4MmMxNjkyYTE4NDc1YzZlNjY5ZGJiNTlkZjhmOTJkNWU2NjlhZDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMyZDEyNTRlYTE1YTIxMTZiMmVhZjJkZDY0N2ZmMTU2NmMyODBlOTQ3ZjE3Yzc4MGQ0OTIxN2IxMzY3MDA1NzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhhOTkxMjE2NmEwNzYxMDlkZjhmYzRjM2I1YzlhZjY2ZTMyYjZiYTg0MjAwNDI2MmY4Y2QwODIxNWY5YmVlNTYifQ"
         }
       ]
+    },
+    {
+      "statement": "Dismissing a follow-up removes the whole node and its cards, through the same helper as cancel.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/store/store.ts#L76-L102",
+          "version": "repo-lines-v1:sha256:f048760f7d8df356c6535d6917407b80a9b2619c9c7ebb2d0ef1014d194cf1fe:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMWQxYTYzMzkwMjI5Yzc5ODM0N2U4M2EwNDA1NDQxYzk0MDAwMzUyODRhZDE2OGMxYmY2Y2RmMWQ3MGEzNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkMTliMDQxOTBmYjczNzFhMTJiNDhiYmZhMTJhYWY4MTdkNWE5YmYxNWQ5YTM3NjU5YjAxNzFhMmQyNTQ2NWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkyOTJlZGM2NjBiMjVjMjc2NDliYzI0NjI1ZmYxMGNlMjkyMDQ1YWEyODU1ZGM0OTlhNzM4OWQ5MjQ5MGI0YjYifQ"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/store/store.ts#L376-L398",
+          "version": "repo-lines-v1:sha256:5d2a4122c88eff8f93106906747bd3c7e95b077e5c0456a2f95f6e2fcc7f482e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJmYWVjMjI3MzAzNTgwYWY3NjJjNmI2M2VlYTJmYThlY2MwOTM0MDVkYjZjYmRlNjlkMTYwZTkyZmJiZTdiYTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlNjczYWJkNDU3YTk3ZWVhMTdhNjAwNjJlYjBmYWVhNmJkZjA5NDg2OGNjNmI4ZjhjMGViZGEyZjYxZWQ0MmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRhYWZiYmE2MjY0OTg4NDYwM2JlZDAyODBlMTljYmNkNmY3YTU5M2ZlZjI2NTlmMzFhNTM3ZjM0ZmUyMDM0MGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEzZjBiMjFmYTA3OGI4ZTcwOGEyZWM4YWQyM2RlYjJkZDc2Yjc0ZGViZjMyODViZDc1YjM4YzNlMTEwMDE3NDEifQ"
+        }
+      ],
+      "id": "claim_4e53f41c24624be09b431e5aa1d1a6fe"
+    },
+    {
+      "statement": "Comparison card IDs contain the segment comparison, while their registry entries use __comparison as the place.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/scopes/atlas/query_provider.tsx#L203-L224",
+          "version": "repo-lines-v1:sha256:bf3485e3ccfaf10889247f69803fa7c6a532d04fa568bbdca3bb0fe68c6e2617:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczMzZlNjVkNzhkYzgzMzQwNTI0MDU1MDFlMmFlYTEzOTUzNGY2ZGZmNDU2MjA3MTBhMTM5OTBlMDlmYjFhZWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZiNGY0MzU2YzdhNGVmMTczMDc5ZDE5NWE1YjM1NDYwNTJlMjEyNDI0ZTIxZjU1ZDgxZTQ5NjhkYmQwOWFlOWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE4MmNlYjc2OWM4ZDY1MDk1MjM5YjQxZDkzODgwNTc0M2RiMjUzMTljY2Y5MzhhMTRkMmYxZDQ5YWFhNGVmODMifQ"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/store/store.ts#L477-L479",
+          "version": "repo-lines-v1:sha256:7e9307f2f1a64076a1e7d006ee6ae409cbb965d86160b34c2a3471d6d4640d2c:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2YxZjEyNDE5YjNjMTdlMDkxOTE0OTBjNmYyMzk0ZjRhN2Q5MGFjZTNkN2U5YTFlYjQxMDNiYTllOTJlNjExNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzE3MTEwZmU2MTJjNzNhMWY5ZGFhYjdlOTI5NDI3ZDUwNjNjOWFlZDc2MWI2OTM2NmM0NGJkZWI0N2E2ZTVlNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTRkOTk3MDBhMDhjMTdhNDI3MjBkNDg2YzdlMGI3YjQxODRiNzgyOTE3NDYwYWVjYWViNTI5NjRmMThlZmFhMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjExYWRkYWE4NzVhZjM5MDY1ODI0ODg1MTA2Y2ZiY2ZjZDYxN2FkMDY1N2M1NGI4MDk4Zjg4MmJmNzhiZjY3MiJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/scopes/atlas/sync_store.ts#L271-L276",
+          "version": "repo-lines-v1:sha256:2b632cf5b3498ea5b46a787adc8b934e1ca7edcc1d39a8168c94f82034bd7da7:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGVjNTFjZGFkZjk2ZDY3ZmJjZWFmODcyYzhhZTQ3MDk4ODVmNTRhNzg2MTU5ZDJiMzUzMmUyZDlmZmI4NzZmYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTAxMTVmMDY0MTBjZmFiNGQ2OWMxZWYxMmIxNTZkZWQ4ODhjNmZmMTUwOWZjZjRlZjIyYzZiMjcxYTM5OTAwZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmY3NzQ4NTkyYTM3MTQ1NTBhOGZlZmQzMzgwMDE0NzY4MzIxMTQ3Y2ZhYTNhY2RiNDNhNGM5NTNlMTUxOTM3NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTI3ODEwNjVlOTZmZDU0YmI5NmQyYmExYTg0MzY0Y2RmOTcwNTQxYmRiZGZhN2E5YmFlMTY3NzY2Y2Y0MWFmMyJ9"
+        }
+      ],
+      "id": "claim_90722ce23efb4ba1888bd9eaa78eee74"
+    },
+    {
+      "statement": "Card placement and clone registration return objects with a cleanup method; the other four registrations return a cleanup function.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/scopes/atlas/atlas_provider.tsx#L118-L152",
+          "version": "repo-lines-v1:sha256:59acc329df96c901bb0d7def8e092ea2247404238d3224cac3daf118013794c3:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhOTdlMmNlY2U0ZjYxMzVlYjFkZTdkZTRhMTg5Zjc1NGE4YTUxYzA1NjY5MzgwZTVlMjc3OTFmMTkxMmYwYjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkOWUxMjU0NjQyNTU3NmQzZGVhZThjOWI5ZGJmMTI4ZDVkNmRkYWY1ZDdmZTg1NzkzNDkyN2RlZmZhM2I5ZGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIxMjlmMWZkMTJiMjEwYWQ0ODY0OTJkNjdiOWVkZGQ3N2FjOGIxYzYyYjEyZDNmYmY1NmNmMjBkMDA0YmQ2ZjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc1NmU4MTNjNjBhNWJhNWM3YWQxYmY3MDE1N2Q2ZTcyNDAzMTEyOGEyYzI2ODIwYzg0MTI3ODI0YmI4MWFhOGMifQ"
+        }
+      ],
+      "id": "claim_7190402907dc434e9b7c92e402ba2137"
+    },
+    {
+      "statement": "A card whose content cannot be derived gets no shape but keeps its registry entry.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/scopes/atlas/sync_store.ts#L280-L295",
+          "version": "repo-lines-v1:sha256:c50c3d1897a30bdc65a49140f8c67b69d1511f2d63b9eb4718f9fb6c112d1fec:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5MDI1YWJhMTczNmMwMTNlYmEzOWQ2MTIxMWY2NmI3Y2I4YmExNTY5NTU5Y2E2YWZlNDIxZTA4ZGE0YmJmZjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEyNzgxMDY1ZTk2ZmQ1NGJiOTZkMmJhMWE4NDM2NGNkZjk3MDU0MWJkYmRmYTdhOWJhZTE2Nzc2NmNmNDFhZjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmMzdhYTI1MGNmNTRkOTI5ZmE2N2FlYzU4Yzc1MGI4YmQ5YTc1ZTUwZDNjMDE4MzRkZmYyYjA3Y2YzZDExOTEifQ"
+        }
+      ],
+      "id": "claim_098797d7379144b6bd63c533bd74883c"
+    },
+    {
+      "statement": "Store sync skips cards whose ID it already knows, so importing them again does not re-place or refill them.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/scopes/atlas/sync_store.ts#L267-L269",
+          "version": "repo-lines-v1:sha256:181a8b6e62c875807cd65c4971641e5f80ce93a849b460e1c9048cca9005c8af:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGQ4MDcwZjQwZmNjZTI4MThhMDg1ZGRiMTA3OTY3YTUzY2VhY2EwOTBhODBlNjgxNWY3YThiYWQxMTQ4MzY2YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWQ3YjE4NzY1N2U0YWUwYmZhMTBlNmViOTZjM2E2NmVjYTE0ZWNhM2I0YWE3OTE4ZTNmMDhkZGU1MDIzNzRhNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzQ1ODRiMjM2MTJhOGRhMDE0NTJlNjYxODk4OGEyMDhmNTE2ZGU0OGZmNmMwOGRkNzIzM2JmZGYxZmZjZmY5NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDc5MGM0YjA4OGExZWFkYjRhZjZlZGRiZTU1MzdjMTE0NWFiZTE4Y2QzYzRmZTlhODg1MWE5ODFiNTg3MzIwMyJ9"
+        },
+        {
+          "resource": "repo://dataweaver/apps/web/src/components/scopes/atlas/sync_store.ts#L297-L339",
+          "version": "repo-lines-v1:sha256:a59ee53a048b5a017760d3cd57a9cbe15d7156ab60370b0dd04cd8e7dad01c49:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5ODIwMTFmOWZiZDhkNjQzYzQxNmIxOWNhOWU1ZWFkNDY5NTljMDcyMWRmMTZkZjRiODZmMjUyMWU5YWNmOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhkMDE4MDM3MjdkMTJmMDRlZDk0M2RhM2FhZWU3ZDQ4NDQ3YWNkZmIzODkxODAwY2I0ZGQwOWRhNDBlYTJmMzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMTQ2NGIyMGU0ZTgxZTIxODdiZjNkZDBjNzIwMzRmZjRkN2UyY2M4M2Q0OTJjZGU0MWU5NWExZWVlYmI1YmMifQ"
+        }
+      ],
+      "id": "claim_fe672d8eb9244255a918b4918ea359f1"
+    },
+    {
+      "statement": "Import replaces the store and resets the processing flags but does not abort a running question.",
+      "evidence": [
+        {
+          "resource": "repo://dataweaver/apps/web/src/store/serialization.ts#L88-L95",
+          "version": "repo-lines-v1:sha256:5c6ba8bdf7b08d519b631d207c98dbabce19391596d2e3b3e359c06ebc2eac63:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjU1NjdiNzQwMzAzNzA0ZDE1N2QwNDFkYzA4ZmJlZjRkYTUxNjM5NzM3YmI0ZGFhNjc1Y2E2MWFlOTJlMzhhMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2EzZTQ2Zjk0Mjc2YjZmNmY0ZWQxZjAyYWY3OGJlZjZhMmVlMWM0MzlkZDU1ODRiOTczOTQ4MzEzMjE0ZDJiNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWRiM2U3Y2QwYzNhNjIzMDQ3NjY4MTYxZDEwNGU5OWQ4NjIwOWNhM2U3NzU0YTI1YjExOWE0OTA3ODc4MDQyNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWNmMDEyMjQxNzNlYWYzZTNkYmY5OWYzMjc4NDQ1ZWE5N2E3Y2VlNGNmMTgyNzRjNDkxMjc2MjczNGQ1NDNiYSJ9"
+        }
+      ],
+      "id": "claim_68e8215fb97145ddb165871c6a00e73a"
     }
   ],
   "verification": {

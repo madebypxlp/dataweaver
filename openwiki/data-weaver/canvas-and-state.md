@@ -52,13 +52,15 @@ The parent of a new question is the newest node among the selected cards. With n
 
 Cancelling a question removes its node and cards. A failed question keeps its node, marked `error`, and loses its cards.
 
+Closing a follow-up panel also removes the whole node, with any cards it produced. `nodeDismissFollowUp` uses the same `removeNode` as cancel, although its name suggests that it only hides the panel.
+
 ## From store to canvas
 
 1. A stream event writes results to the node, then registers cards. This order matters, because the sync code reads the node as soon as a card appears.
 2. `useStoreShapeSync` watches `cards`. It derives content for new cards and calls `add`. It also handles a changed type, a changed chart style and removed cards.
 3. If no content can be derived, no shape is made. The registry entry stays.
 
-Shape IDs are built from their parts: `shape:<node>__<place>__table`, `__notes`, `__chart`, or `__chart__<variable>`. Comparison cards use `__comparison` as the place. Several modules build or match these IDs, so change them together.
+Shape IDs are built from their parts: `shape:<node>__<place>__table`, `__notes`, `__chart`, or `__chart__<variable>`. Comparison cards are `shape:<node>__comparison__notes` and `shape:<node>__comparison__chart__<variable>`. Their registry entry has `placeDcid: '__comparison'`, with two leading underscores. `query_provider.tsx` and `store.ts` build the IDs, and `store.ts` and `sync_store.ts` match `__comparison`, so change them together.
 
 When a shape is deleted on the canvas, `register_card_store_sync.ts` removes its registry entry. Nothing does the reverse for a shape that appears on the canvas.
 
@@ -73,7 +75,7 @@ When a shape is deleted on the canvas, `register_card_store_sync.ts` removes its
 | `register_card_bring_to_front.ts` | A moved card goes to the top |
 | `register_card_focus.ts` | Pan to a chart opened from a link |
 
-Each returns a cleanup. Add new ones the same way in `atlas_provider.tsx`, and call the cleanup on unmount.
+`registerCardPlacement` and `registerCardClones` return an object with a `cleanup()` method. The other four return the cleanup function itself. To add one, register it in `mounted` in `atlas_provider.tsx` and call its cleanup in the function that `mounted` returns.
 
 ## Placement
 
@@ -87,19 +89,38 @@ Nothing is saved between visits. The intro panel tells users to export before th
 
 The file does not contain:
 
-- card positions or sizes; imported cards are placed again from scratch
+- card positions or sizes; cards that are not already on the canvas are placed again from scratch
 - text or other shapes drawn directly on the canvas
 - pasted or duplicated cards, which are not in the registry
+- the data source chosen on a chart
 
-If you change the shape of `nodes` or `cards`, raise `STATE_VERSION` in `store/serialization.ts`. Import refuses any other version, and there is no migration code.
+Copied cards, drawings and other shapes that the store does not know stay on the canvas after an import.
+
+Two import cases to know:
+
+- A card whose ID is already on the canvas is not placed or filled again. Only a changed type or chart style is applied. Reload the page before the import to get a clean canvas.
+- Import does not stop a running question. Later events can then register cards for a question that is no longer in the store, and these never appear. Cancel the question first.
+
+If you change the shape of `nodes` or `cards`, raise `STATE_VERSION` in `store/serialization.ts`. Import refuses any other version, and there is no migration code, so files saved before then stop working. Import checks only that the main parts exist, not each field. A breaking change without a new version is accepted and fails later.
+
+### Add saved state
+
+1. Add the field to `HistoryNode` or `CardEntry` in `server/types.ts`. Both are saved whole.
+2. Set it through an action in `store/store.ts`.
+3. For a new top-level part of the store, add it to `StateEnvelope`, `exportState`, `importState` and `hasValidState` in `store/serialization.ts`.
+4. Make the field optional if old files should still load. If not, raise `STATE_VERSION`.
+5. Check by exporting, reloading and importing.
 
 The other six export formats in the menu are placeholders. Choosing one shows an "Unsupported export format" message.
 
 ## Cards the store does not know
 
-A copied card, or a card brought back by undo after a delete, exists on the canvas but has no registry entry. Two features depend on that entry:
+A copied card, or a card brought back by undo after a delete, exists on the canvas but has no registry entry. Three features depend on that entry:
 
 - Variable links in the card do nothing, because `cardRegisterChart` returns when the parent is unknown.
+- The card gives no context to the next question.
 - Compare ignores the card, because selected results are looked up in the registry.
+
+A link on a normal card can also do nothing. If its variable or place is not in that question's results, an entry is registered but no chart can be made.
 
 See [Cards and charts](cards-and-charts.md) for what a card renders and [Query pipeline](query-pipeline.md) for where results come from.

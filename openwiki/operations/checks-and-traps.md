@@ -43,7 +43,7 @@ generated: { by: "unknown", at: "2026-12-27T00:41:04.869Z" }
 | Data Weaver | `pnpm lint`, `pnpm build` | Types, Biome, Stylelint, compile |
 | Narratives | `npm run lint`, `npm test` | Types, hash routing, observation helpers |
 | Cloud Functions | `go test ./...` in `gcf/` | Folder layout, manifest, topic name |
-| Dataflow job | `test.sh` | Manual run against a test project |
+| Dataflow job | `test.sh` in `bigtable_automation/java/dataflow/` | Manual run. It deletes and remakes the test table you name |
 
 Only the Go tests have a CI file, `cloudbuild.test.yaml`. No CI file runs lint or tests for either front end. Run them yourself.
 
@@ -72,21 +72,27 @@ Data Weaver has no automated tests, though `FRONTEND_CONVENTIONS.md` requires th
 **Data Weaver**
 
 - "No data" in a table can mean the observation API failed. Errors there are caught and not logged.
-- A skipped place can mean a tool timeout, a reached tool limit or a bad model reply. The message is the same for the first two.
-- A link that does nothing on a copied or restored card is a missing registry entry. See [Canvas and state](../data-weaver/canvas-and-state.md).
+- A skipped place can mean a tool timeout, a reached tool limit, a bad model reply, no variables or no place ID. The message is the same for the first two.
+- An `error` that clears all of a question's cards can come from one failed Gemini call on the last place.
+- A question that ends normally with cards missing can be a dropped connection. The browser treats a closed stream as complete.
+- Several places asked and only one table shown means the other places had no data. That case makes no notes and no chart.
+- A link that does nothing on a copied or restored card is a missing registry entry. On a normal card, its variable or place has no result. See [Canvas and state](../data-weaver/canvas-and-state.md).
+
+- An import that leaves cards where they were met the same card IDs on the canvas. Reload first. See [Canvas and state](../data-weaver/canvas-and-state.md#export-and-import).
 
 **Cloud Functions**
 
 - `DoesObjectExist` returns true for any error except "not found". A permission problem on the control folder therefore looks as if the import already ran.
 - When `launched.txt` exists, the code wraps an empty error, which gives no error at all. The function ends as a success, with no message about the skip. To load a table again, remove `launched.txt` and the old table first.
-- The custom function indexes into the file path before it checks the file name. A file at the top of the bucket, or one folder down, makes it panic. Its trigger covers the whole bucket.
-- `gcf/base/local/deploy.sh` without `flex` reads a config that points at a Flex Template but does not export `tempLocation`. The launch then fails unless you set that variable yourself.
+- `gcf/base/local/deploy.sh` without `flex` reads a config that points at a Flex Template but does not export `tempLocation`, so the launch fails. Use `flex`.
+- A custom import that misses data can have several MCF table folders in one import. Only the last is kept. See [Import automation](../bigtable-import/import-automation.md).
 
 **Narratives**
 
-- Default colours and logo mean the branding request failed or returned nothing. Look for a `[branding]` warning in the console.
+- Default colours and logo mean the branding request failed, or the agent returned no branding and no address. Only a failure logs a `[branding]` warning in the console.
 - Empty charts can mean the external component script did not load.
-- An updated answer in the wrong chat comes from switching sessions during a stream.
+- An answer in the wrong chat, or one that stops growing, comes from switching sessions during a stream.
+- An old chat with its last turn missing had a stream that never sent `done`.
 
 ## Changes that need care
 
@@ -94,11 +100,14 @@ Data Weaver has no automated tests, though `FRONTEND_CONVENTIONS.md` requires th
 | --- | --- |
 | JSON fields in a prompt | The matching interface and renderer |
 | A stream event | `server/types.ts`, the route and `query_provider.tsx` |
-| Shape ID format | `query_provider.tsx`, `store.ts` and `sync_store.ts` |
+| Shape ID format or `__comparison` | `query_provider.tsx`, `store.ts` and `sync_store.ts` |
 | Store shape | `STATE_VERSION` |
 | Card props | The interface and the tldraw validators |
 | Colour tokens | Run `pnpm generate:tokens` |
-| Dataflow parameters | Java options, template metadata and the Go launcher |
+| Dataflow parameters | Java options, template metadata and both launch functions in the Go launcher |
+| Function settings | Config files, local scripts and `main.tf` in Terraform |
+| Dataflow template version | Every place listed in [Builds and deploys](builds-and-deploys.md#dataflow-template) |
+| Data Weaver deploy flags or secrets | `cloudbuild.dataweaver.yaml` and `deploy.sh` |
 | `gcf/proto/dc_manifest.proto` | It is a copy from another repository. Its header says not to edit it here |
 
 See [Query pipeline](../data-weaver/query-pipeline.md), [Cards and charts](../data-weaver/cards-and-charts.md), [Narratives app](../narratives/narratives-app.md) and [Import automation](../bigtable-import/import-automation.md).
