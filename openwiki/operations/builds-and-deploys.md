@@ -54,6 +54,12 @@ Both release paths build an image tagged with a commit SHA and deploy it to the 
 
 Three values come from Secret Manager: `TLDRAW_LICENSE_KEY`, `DATA_COMMONS_API_KEY` and `GEMINI_API_KEY`. Neither path sets the optional variables, so the service uses the defaults unless someone set them on the service itself. The two files repeat the same deploy flags; change both.
 
+**Go back to an earlier version.** There is no rollback script. Each release leaves an image tagged with its commit, so run the `gcloud run deploy` command from `deploy.sh` with the earlier tag. Do not run the whole script, because it builds a new image. First check that the image is still in Artifact Registry: this repository does not show whether old images are deleted. `deploy.sh` uses the short SHA and `cloudbuild.dataweaver.yaml` the full one. An image from `deploy.sh` can hold uncommitted changes, so its tag does not prove what is in it.
+
+### Packages in the image
+
+The image installs with `--frozen-lockfile`, so commit `dataweaver/pnpm-lock.yaml` with every change to a `package.json`, or the image build fails. A new workspace package also needs its own lines in the Dockerfile: its `package.json` in the first stage and its `node_modules` in the second. Copy the two lines for `packages/tokens`.
+
 ### Prompt files in the image
 
 The server reads prompts and service defaults from `src/server/config` at run time, relative to the working folder. The image contains only the standalone and static output. `next.config.ts` does not list these files, so they reach the image only if the Next.js build traces them. After you add a prompt file or move the folder, run the built image and ask a question.

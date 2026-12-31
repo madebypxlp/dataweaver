@@ -79,7 +79,7 @@ Quiet failures are in [Checks and traps](operations/checks-and-traps.md#failures
 | "This file was exported from version ..." | The export has another `STATE_VERSION` | `dataweaver/apps/web/src/store/serialization.ts` |
 | "tempLocation is not set in environment" | A Flex Template was launched without that setting | `gcf/lib/dataflow_launcher.go` |
 | "Mix of TMCF/CSV and data MCF are not supported" | One table folder holds both kinds | `gcf/custom/layout.go` |
-| The Dataflow job fails on a row | The value has a comma, so the line does not split into two parts | `CsvImport.java` |
+| The Dataflow job fails on a row | The value has a comma, so the line does not split into two parts. The table and `launched.txt` stay behind, so fix the data, then follow [Load a table again](bigtable-import/import-automation.md#recipes) | `CsvImport.java` |
 
 ## Tests that protect behavior
 

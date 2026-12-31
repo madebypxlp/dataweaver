@@ -53,9 +53,9 @@ Edit the JSON in `dataweaver/packages/tokens/src/`, then run `pnpm generate:toke
 | `variables.json` | `_tokens.scss`, `tokens.ts` | Breakpoints |
 | `eases.json` | `_tokens.scss`, `tokens.ts` | Easing curves |
 
-A colour is a list of three channels, four with alpha, or an alias such as `"$accent"`. An alias to an unknown name stops the generator with an error.
+A color is a list of three channels, four with alpha, or an alias such as `"$accent"`. An alias to an unknown name stops the generator with an error.
 
-CSS keeps aliases as `var()` references. TypeScript gets fixed values at build time. A theme that overrides a CSS variable at runtime will therefore not change colours read from `COLORS`, such as chart series.
+CSS keeps aliases as `var()` references. TypeScript gets fixed values at build time. A theme that overrides a CSS variable at runtime will therefore not change colors read from `COLORS`, such as chart series.
 
 ## Styles
 
@@ -78,7 +78,7 @@ CSS keeps aliases as `var()` references. TypeScript gets fixed values at build t
 
 `pnpm fix` applies Biome's unsafe fixes too. Read the diff afterwards.
 
-## Add or change a colour
+## Add or change a color
 
 1. Edit `packages/tokens/src/colors.json`. Give a component its own token that points at a shared one, such as `"card-new": "$accent"`.
 2. Run `pnpm generate:tokens` from `dataweaver/`.

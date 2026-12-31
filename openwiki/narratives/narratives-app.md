@@ -87,7 +87,7 @@ To fix or extend this, tie the setters in `chat_session_context.tsx` to the sess
 
 Any failure falls back to the defaults with a console warning. Each request has a 15 second limit.
 
-The file can set the instance name, colours, fonts, logo, suggestions and metrics. It can also set `navigation` and `footer_text`, but no component reads them. Tabs come from `nav_config.ts`, and the footer text is fixed in the chat view.
+The file can set the instance name, colors, fonts, logo, suggestions and metrics. It can also set `navigation` and `footer_text`, but no component reads them. Tabs come from `nav_config.ts`, and the footer text is fixed in the chat view.
 
 ## Metrics dashboard
 
@@ -113,7 +113,7 @@ An answer shows at most three charts. The first three are taken before incomplet
 
 **Add a stream field.** In `src/hooks/use_sse_chat.ts`, add it to `SseEvent`, to `ChatTurn`, and to `applyEvent`. Turns are saved in the browser, so make the new `ChatTurn` field optional or old chats will lack it. Show it in `src/components/panel_answer.tsx`.
 
-**Add a branding field.** In `src/hooks/use_branding.ts`, add it to `RawBranding` and `Branding`, map it in `mapRawToBranding`, and add a default to `DEFAULT_BRAND` if it needs one. A field that is not mapped is dropped. For a colour or font, also set the variable in `applyCssVars` and use it in the `@theme` block of `src/index.css`.
+**Add a branding field.** In `src/hooks/use_branding.ts`, add it to `RawBranding` and `Branding`, map it in `mapRawToBranding`, and add a default to `DEFAULT_BRAND` if it needs one. A field that is not mapped is dropped. For a color or font, also set the variable in `applyCssVars` and use it in the `@theme` block of `src/index.css`.
 
 **Check any change** with `npm run lint` and `npm test`. The tests cover only hash routing and the observation helpers, so try the chat against a real agent too.
 

@@ -69,7 +69,7 @@ Links that start with `#fetch` become buttons. A click opens a chart for that va
 - **Style.** The saved style wins. Without one, a chart with more than 15 points in total is a line chart, and the rest are vertical bars.
 - **Source.** Each variable can have several facets, meaning data sources. The user can switch between them. In a comparison, each series has its own selector.
 - **Table tab.** Every chart has a table view of the same data.
-- **Series.** `merge_series_data.ts` joins series by date and fills gaps with null. Colours repeat after six series.
+- **Series.** `merge_series_data.ts` joins series by date and fills gaps with null. Colors repeat after six series.
 - **Same place, many variables.** The comparison chart draws every variable for that place on one chart.
 
 The chosen style is written to both the store and the shape. The chosen source is local to the component, so an export does not keep it.

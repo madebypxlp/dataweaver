@@ -78,9 +78,9 @@ go test ./...
 | --- | --- |
 | Change how a question is parsed, searched or answered | [Query pipeline](data-weaver/query-pipeline.md) |
 | Change prompts, or add a stream event or pipeline step | [Query pipeline](data-weaver/query-pipeline.md) |
-| Change canvas behaviour, history, saved state, import or export | [Canvas and state](data-weaver/canvas-and-state.md) |
+| Change canvas behavior, history, saved state, import or export | [Canvas and state](data-weaver/canvas-and-state.md) |
 | Add a chart style or a card type | [Cards and charts](data-weaver/cards-and-charts.md) |
-| Add a colour, or change breakpoints or shared UI | [UI conventions and tokens](data-weaver/ui-conventions-and-tokens.md) |
+| Add a color, or change breakpoints or shared UI | [UI conventions and tokens](data-weaver/ui-conventions-and-tokens.md) |
 | Add a view, stream field or branding field, or change the metrics dashboard | [Narratives app](narratives/narratives-app.md) |
 | Change cache loading, custom imports, a Dataflow parameter or Terraform | [Import automation](bigtable-import/import-automation.md) |
 | Find an environment variable, add a custom project, or build and deploy anything | [Builds and deploys](operations/builds-and-deploys.md) |

@@ -1,7 +1,7 @@
 ---
 type: Workflow
 title: Data Weaver query pipeline
-description: How a typed question becomes streamed results, covering the API route, Gemini and Data Commons calls, prompts, configuration and failure behaviour.
+description: How a typed question becomes streamed results, covering the API route, Gemini and Data Commons calls, prompts, configuration and failure behavior.
 tags: [data-weaver, api, sse, gemini, mcp, prompts]
 verified:
   - by: openwiki/0.7.2
@@ -115,7 +115,7 @@ Prompt files and service settings are cached in memory after the first read. Res
 
 **Add a step.** Put it in `server/steps/`, call it from the route, and pass `signal` on so that Cancel stops it. Decide whether a failure should skip the place, be logged, or end the question.
 
-## Failure behaviour
+## Failure behavior
 
 - **Gemini fails during parsing or discovery, or the MCP tool list cannot be read.** The whole question ends in an `error` event, even if earlier places already returned data. The browser then removes all of that question's cards.
 - **A tool call fails or times out.** MCP calls stop after 30 seconds. The loop returns no text and the place is skipped.

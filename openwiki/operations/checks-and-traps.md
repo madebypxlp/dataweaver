@@ -77,7 +77,6 @@ Data Weaver has no automated tests, though `FRONTEND_CONVENTIONS.md` requires th
 - A question that ends normally with cards missing can be a dropped connection. The browser treats a closed stream as complete.
 - Several places asked and only one table shown means the other places had no data. That case makes no notes and no chart.
 - A link that does nothing on a copied or restored card is a missing registry entry. On a normal card, its variable or place has no result. See [Canvas and state](../data-weaver/canvas-and-state.md).
-
 - An import that leaves cards where they were met the same card IDs on the canvas. Reload first. See [Canvas and state](../data-weaver/canvas-and-state.md#export-and-import).
 
 **Cloud Functions**
@@ -89,7 +88,7 @@ Data Weaver has no automated tests, though `FRONTEND_CONVENTIONS.md` requires th
 
 **Narratives**
 
-- Default colours and logo mean the branding request failed, or the agent returned no branding and no address. Only a failure logs a `[branding]` warning in the console.
+- Default colors and logo mean the branding request failed, or the agent returned no branding and no address. Only a failure logs a `[branding]` warning in the console.
 - Empty charts can mean the external component script did not load.
 - An answer in the wrong chat, or one that stops growing, comes from switching sessions during a stream.
 - An old chat with its last turn missing had a stream that never sent `done`.
@@ -103,7 +102,7 @@ Data Weaver has no automated tests, though `FRONTEND_CONVENTIONS.md` requires th
 | Shape ID format or `__comparison` | `query_provider.tsx`, `store.ts` and `sync_store.ts` |
 | Store shape | `STATE_VERSION` |
 | Card props | The interface and the tldraw validators |
-| Colour tokens | Run `pnpm generate:tokens` |
+| Color tokens | Run `pnpm generate:tokens` |
 | Dataflow parameters | Java options, template metadata and both launch functions in the Go launcher |
 | Function settings | Config files, local scripts and `main.tf` in Terraform |
 | Dataflow template version | Every place listed in [Builds and deploys](builds-and-deploys.md#dataflow-template) |
